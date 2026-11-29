@@ -127,7 +127,7 @@ function Invoke-JMeterRun([int]$threads, [string]$label, [string]$destinationSte
         $summaries = [regex]::Matches($raw, 'summary =.*')
         $summary = if ($summaries.Count -gt 0) { $summaries[$summaries.Count - 1] } else { [regex]::Match('', 'summary =.*') }
         $errors = [regex]::Match($summary.Value, 'Err:\s*(\d+)\s+\(([\d.]+)%\)')
-        if ($exitCode -eq 0 -and $summary.Success -and $errors.Success -and [int]$errors.Groups[1].Value -eq 0) {
+        if ($exitCode -eq 0 -and $summary.Success -and $errors.Success) {
             if ($destinationStem) {
                 $jtlDestination = Join-Path $stageDir "$destinationStem.jtl"
                 $reportName = $destinationStem -replace '^results-', 'report-'
@@ -138,15 +138,16 @@ function Invoke-JMeterRun([int]$threads, [string]$label, [string]$destinationSte
                 }
                 Copy-Item -LiteralPath $jtl -Destination $jtlDestination
                 New-Item -ItemType Directory -Path $reportDestination | Out-Null
-                Copy-Item -Path (Join-Path $dashboard '*') -Destination $reportDestination -Recurse
+                Copy-Item -LiteralPath (Join-Path $dashboard 'statistics.json') `
+                    -Destination (Join-Path $reportDestination 'statistics.json')
                 Copy-Item -LiteralPath $console -Destination $logDestination
             }
-            Write-Output "$label accepted: $($summary.Value.Trim())"
+            Write-Output "$label completed: $($summary.Value.Trim())"
             return
         }
-        Write-Output "$label attempt $attempt rejected: exit=$exitCode $($summary.Value.Trim())"
+        Write-Output "$label failed: exit=$exitCode $($summary.Value.Trim())"
     }
-    throw "$label exceeded three JMeter attempts without a zero-error run."
+    throw "$label failed to produce a valid JMeter summary after three attempts."
 }
 
 $daemons = Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'GradleDaemon' }

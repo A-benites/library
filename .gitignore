@@ -46,3 +46,10 @@ bin/
 database.sqlite
 /database.db
 /database-bench.db*
+
+# JMeter dashboards are generated from the committed JTL and statistics JSON.
+/docs/bench/**/report-*/content/
+/docs/bench/**/report-*/sbadmin2-1.0.7/
+/docs/bench/**/report-*/index.html
+/docs/bench/**/jmeter-warmup-*/dashboard/
+/docs/bench/**/jmeter-warmup-*-dashboard/
