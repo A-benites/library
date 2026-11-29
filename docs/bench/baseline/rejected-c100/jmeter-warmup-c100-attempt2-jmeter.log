@@ -1,0 +1,433 @@
+2026-11-29 19:17:47,952 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-29 19:17:47,984 INFO o.a.j.JMeter: Loading user properties from: C:\Users\amirb\AppData\Local\Temp\stage4-tools\jmeter\apache-jmeter-5.6.3\bin\user.properties
+2026-11-29 19:17:47,985 INFO o.a.j.JMeter: Loading system properties from: C:\Users\amirb\AppData\Local\Temp\stage4-tools\jmeter\apache-jmeter-5.6.3\bin\system.properties
+2026-11-29 19:17:47,986 INFO o.a.j.JMeter: Setting JMeter property: threads=100
+2026-11-29 19:17:47,986 INFO o.a.j.JMeter: Setting JMeter property: responseTimeout=120000
+2026-11-29 19:17:47,986 INFO o.a.j.JMeter: Setting JMeter property: ramp=0
+2026-11-29 19:17:47,986 INFO o.a.j.JMeter: Setting JMeter property: duration=60
+2026-11-29 19:17:47,995 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-29 19:17:47,995 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-29 19:17:47,995 INFO o.a.j.JMeter: java.version=21.0.4
+2026-11-29 19:17:47,995 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-29 19:17:47,995 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-29 19:17:47,996 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-29 19:17:47,996 INFO o.a.j.JMeter: os.version=10.0
+2026-11-29 19:17:47,996 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-11-29 19:17:47,996 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-29 19:17:47,996 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-11-29 19:17:47,996 INFO o.a.j.JMeter: Available Processors =16
+2026-11-29 19:17:48,007 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-29 19:17:48,008 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-29 19:17:48,008 INFO o.a.j.JMeter: JMeterHome=C:\Users\amirb\AppData\Local\Temp\stage4-tools\jmeter\apache-jmeter-5.6.3
+2026-11-29 19:17:48,008 INFO o.a.j.JMeter: user.dir  =C:\Users\amirb\OneDrive\Documentos\Semestre\Arquitectura de sistemas\03.architectures\library
+2026-11-29 19:17:48,009 INFO o.a.j.JMeter: PWD       =C:\Users\amirb\OneDrive\Documentos\Semestre\Arquitectura de sistemas\03.architectures\library
+2026-11-29 19:17:53,048 INFO o.a.j.JMeter: IP: 192.168.56.2 Name: DESKTOP-3IKTVVU FullName: DESKTOP-3IKTVVU
+2026-11-29 19:17:53,062 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\amirb\AppData\Local\Temp\stage4-tools\baseline\jmeter-warmup-c100-20261129-191633-793-attempt2\dashboard'
+2026-11-29 19:17:53,066 INFO o.a.j.s.FileServer: Default base='C:\Users\amirb\OneDrive\Documentos\Semestre\Arquitectura de sistemas\03.architectures\library'
+2026-11-29 19:17:53,068 INFO o.a.j.s.FileServer: Set new base='C:\Users\amirb\OneDrive\Documentos\Semestre\Arquitectura de sistemas\03.architectures\library\docs\bench'
+2026-11-29 19:17:53,312 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-29 19:17:53,349 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-29 19:17:53,354 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-29 19:17:53,360 INFO o.a.j.s.SaveService: Loading file: C:\Users\amirb\OneDrive\Documentos\Semestre\Arquitectura de sistemas\03.architectures\library\docs\bench\library.jmx
+2026-11-29 19:17:53,460 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 19:17:53,460 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 19:17:53,461 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 19:17:53,461 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 19:17:53,461 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-29 19:17:53,461 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-29 19:17:53,474 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-29 19:17:53,480 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-11-29 19:17:53,480 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: C:\Users\amirb\AppData\Local\Temp\stage4-tools\baseline\jmeter-warmup-c100-20261129-191633-793-attempt2\jmeter-warmup-c100.jtl
+2026-11-29 19:17:53,480 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Users\amirb\AppData\Local\Temp\stage4-tools\jmeter\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-11-29 19:17:53,481 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-11-29 19:17:53,485 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-11-29 19:17:53,488 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-11-29 19:17:53,489 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-11-29 19:17:53,489 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-11-29 19:17:53,489 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-11-29 19:17:53,489 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-11-29 19:17:53,489 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-11-29 19:17:53,489 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-11-29 19:17:53,489 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-11-29 19:17:53,493 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,494 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,494 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,494 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,494 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,494 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,494 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,494 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,495 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,495 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-29 19:17:53,496 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-29 19:17:53,496 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-11-29 19:17:53,496 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-11-29 19:17:53,496 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-29 19:17:53,496 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-11-29 19:17:53,497 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-11-29 19:17:53,513 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-29 19:17:53,513 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-29 19:17:53,513 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-29 19:17:53,520 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-29 19:17:53,520 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-29 19:17:53,614 INFO o.a.j.JMeter: Running test (1795990673614)
+2026-11-29 19:17:53,635 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Library load
+2026-11-29 19:17:53,636 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Library load.
+2026-11-29 19:17:53,636 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-29 19:17:53,636 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=0 delayedStart=false
+2026-11-29 19:17:53,731 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-29 19:17:53,731 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-29 19:17:53,866 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-50
+2026-11-29 19:17:53,866 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-29
+2026-11-29 19:17:53,866 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-45
+2026-11-29 19:17:53,866 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-77
+2026-11-29 19:17:53,866 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-37
+2026-11-29 19:17:53,867 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-54
+2026-11-29 19:17:53,866 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-61
+2026-11-29 19:17:53,867 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-58
+2026-11-29 19:17:53,868 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-97
+2026-11-29 19:17:53,868 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-60
+2026-11-29 19:17:53,868 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-89
+2026-11-29 19:17:53,869 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-91
+2026-11-29 19:17:53,869 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-46
+2026-11-29 19:17:53,869 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-93
+2026-11-29 19:17:53,869 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-71
+2026-11-29 19:17:53,870 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-76
+2026-11-29 19:17:53,870 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-36
+2026-11-29 19:17:53,870 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-86
+2026-11-29 19:17:53,871 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-26
+2026-11-29 19:17:53,871 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-12
+2026-11-29 19:17:53,871 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-52
+2026-11-29 19:17:53,871 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-73
+2026-11-29 19:17:53,871 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-2
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-6
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-10
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-25
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-23
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-75
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-65
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-7
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-42
+2026-11-29 19:17:53,873 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-39
+2026-11-29 19:17:53,872 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-41
+2026-11-29 19:17:53,873 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-90
+2026-11-29 19:17:53,873 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-57
+2026-11-29 19:17:53,873 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-17
+2026-11-29 19:17:53,873 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-38
+2026-11-29 19:17:53,873 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-35
+2026-11-29 19:17:53,874 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-28
+2026-11-29 19:17:53,874 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-98
+2026-11-29 19:17:53,874 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-94
+2026-11-29 19:17:53,874 INFO o.a.j.s.FileServer: Stored: book-ids.csv
+2026-11-29 19:17:53,874 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-21
+2026-11-29 19:17:53,874 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-3
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-33
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-79
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-100
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-11
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-34
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-63
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-66
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-55
+2026-11-29 19:17:53,876 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-95
+2026-11-29 19:17:53,876 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-64
+2026-11-29 19:17:53,876 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-80
+2026-11-29 19:17:53,876 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-8
+2026-11-29 19:17:53,875 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-82
+2026-11-29 19:17:53,876 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-69
+2026-11-29 19:17:53,876 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-24
+2026-11-29 19:17:53,876 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-53
+2026-11-29 19:17:53,876 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-62
+2026-11-29 19:17:53,877 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-59
+2026-11-29 19:17:53,878 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-15
+2026-11-29 19:17:53,877 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-92
+2026-11-29 19:17:53,878 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-70
+2026-11-29 19:17:53,877 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-72
+2026-11-29 19:17:53,878 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-56
+2026-11-29 19:17:53,878 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-9
+2026-11-29 19:17:53,878 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-20
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-44
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-1
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-74
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-31
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-87
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-22
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-68
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-30
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-32
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-16
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-84
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-96
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-88
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-51
+2026-11-29 19:17:53,879 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-85
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-47
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-99
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-5
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-13
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-40
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-4
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-18
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-43
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-81
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-49
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-48
+2026-11-29 19:17:53,881 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-27
+2026-11-29 19:17:53,881 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-78
+2026-11-29 19:17:53,881 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-83
+2026-11-29 19:17:53,880 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-67
+2026-11-29 19:17:53,881 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-14
+2026-11-29 19:17:53,881 INFO o.a.j.t.JMeterThread: Thread started: Library load 1-19
+2026-11-29 19:17:53,994 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-3IKTVVU
+2026-11-29 19:17:54,007 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-29 19:17:54,011 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-29 19:17:54,011 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-29 19:17:54,011 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-29 19:17:54,011 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-29 19:18:05,687 INFO o.a.j.r.Summariser: summary +    139 in 00:00:12 =   11.5/s Avg:   288 Min:    50 Max: 11414 Err:    46 (33.09%) Active: 100 Started: 100 Finished: 0
+2026-11-29 19:18:53,896 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-89
+2026-11-29 19:18:53,897 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-89
+2026-11-29 19:18:54,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-9
+2026-11-29 19:18:54,442 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-9
+2026-11-29 19:18:54,794 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-1
+2026-11-29 19:18:54,795 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-1
+2026-11-29 19:18:54,839 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-45
+2026-11-29 19:18:54,840 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-45
+2026-11-29 19:18:55,283 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-32
+2026-11-29 19:18:55,283 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-32
+2026-11-29 19:18:55,325 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-74
+2026-11-29 19:18:55,326 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-74
+2026-11-29 19:18:55,380 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-82
+2026-11-29 19:18:55,380 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-82
+2026-11-29 19:18:55,531 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-65
+2026-11-29 19:18:55,531 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-65
+2026-11-29 19:18:55,694 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-98
+2026-11-29 19:18:55,694 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-98
+2026-11-29 19:18:55,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-77
+2026-11-29 19:18:55,791 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-77
+2026-11-29 19:18:55,871 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-20
+2026-11-29 19:18:55,871 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-20
+2026-11-29 19:18:55,879 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-95
+2026-11-29 19:18:55,879 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-95
+2026-11-29 19:18:55,920 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-71
+2026-11-29 19:18:55,920 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-71
+2026-11-29 19:18:55,925 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-38
+2026-11-29 19:18:55,925 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-38
+2026-11-29 19:18:55,981 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-91
+2026-11-29 19:18:55,982 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-91
+2026-11-29 19:18:56,031 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-81
+2026-11-29 19:18:56,031 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-81
+2026-11-29 19:18:56,075 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-7
+2026-11-29 19:18:56,075 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-7
+2026-11-29 19:18:56,096 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-70
+2026-11-29 19:18:56,097 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-70
+2026-11-29 19:18:56,123 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-5
+2026-11-29 19:18:56,123 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-5
+2026-11-29 19:18:56,145 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-56
+2026-11-29 19:18:56,145 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-56
+2026-11-29 19:18:56,152 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-24
+2026-11-29 19:18:56,152 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-24
+2026-11-29 19:18:56,197 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-99
+2026-11-29 19:18:56,197 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-99
+2026-11-29 19:18:56,241 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-63
+2026-11-29 19:18:56,241 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-63
+2026-11-29 19:18:56,258 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-54
+2026-11-29 19:18:56,258 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-54
+2026-11-29 19:18:56,283 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-3
+2026-11-29 19:18:56,283 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-3
+2026-11-29 19:18:56,290 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-2
+2026-11-29 19:18:56,291 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-2
+2026-11-29 19:18:56,339 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-14
+2026-11-29 19:18:56,339 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-14
+2026-11-29 19:18:56,347 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-27
+2026-11-29 19:18:56,347 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-27
+2026-11-29 19:18:56,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-85
+2026-11-29 19:18:56,383 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-85
+2026-11-29 19:18:56,390 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-16
+2026-11-29 19:18:56,390 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-16
+2026-11-29 19:18:56,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-36
+2026-11-29 19:18:56,399 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-36
+2026-11-29 19:18:56,417 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-68
+2026-11-29 19:18:56,417 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-68
+2026-11-29 19:18:56,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-75
+2026-11-29 19:18:56,422 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-75
+2026-11-29 19:18:56,465 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-93
+2026-11-29 19:18:56,466 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-93
+2026-11-29 19:18:56,492 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-44
+2026-11-29 19:18:56,492 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-44
+2026-11-29 19:18:56,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-73
+2026-11-29 19:18:56,525 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-73
+2026-11-29 19:18:56,537 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-84
+2026-11-29 19:18:56,538 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-84
+2026-11-29 19:18:56,577 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-15
+2026-11-29 19:18:56,578 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-15
+2026-11-29 19:18:56,594 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-28
+2026-11-29 19:18:56,594 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-28
+2026-11-29 19:18:56,604 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-88
+2026-11-29 19:18:56,604 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-88
+2026-11-29 19:18:56,614 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-51
+2026-11-29 19:18:56,614 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-51
+2026-11-29 19:18:56,614 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-57
+2026-11-29 19:18:56,615 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-57
+2026-11-29 19:18:56,616 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-46
+2026-11-29 19:18:56,616 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-46
+2026-11-29 19:18:56,637 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-67
+2026-11-29 19:18:56,637 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-67
+2026-11-29 19:18:56,655 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-21
+2026-11-29 19:18:56,656 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-21
+2026-11-29 19:18:56,694 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-49
+2026-11-29 19:18:56,695 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-49
+2026-11-29 19:18:56,719 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-86
+2026-11-29 19:18:56,720 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-86
+2026-11-29 19:18:56,728 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-35
+2026-11-29 19:18:56,728 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-35
+2026-11-29 19:18:56,779 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-53
+2026-11-29 19:18:56,780 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-53
+2026-11-29 19:18:56,805 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-52
+2026-11-29 19:18:56,806 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-52
+2026-11-29 19:18:56,812 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-6
+2026-11-29 19:18:56,812 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-6
+2026-11-29 19:18:56,818 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-17
+2026-11-29 19:18:56,818 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-17
+2026-11-29 19:18:56,820 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-18
+2026-11-29 19:18:56,820 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-18
+2026-11-29 19:18:56,824 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-48
+2026-11-29 19:18:56,824 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-48
+2026-11-29 19:18:56,851 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-34
+2026-11-29 19:18:56,851 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-34
+2026-11-29 19:18:56,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-100
+2026-11-29 19:18:56,857 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-100
+2026-11-29 19:18:56,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-72
+2026-11-29 19:18:56,868 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-72
+2026-11-29 19:18:56,874 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-12
+2026-11-29 19:18:56,875 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-12
+2026-11-29 19:18:56,878 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-25
+2026-11-29 19:18:56,878 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-25
+2026-11-29 19:18:56,886 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-4
+2026-11-29 19:18:56,886 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-4
+2026-11-29 19:18:56,928 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-58
+2026-11-29 19:18:56,928 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-58
+2026-11-29 19:18:56,935 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-40
+2026-11-29 19:18:56,935 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-40
+2026-11-29 19:18:56,937 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-31
+2026-11-29 19:18:56,937 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-31
+2026-11-29 19:18:56,944 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-78
+2026-11-29 19:18:56,944 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-78
+2026-11-29 19:18:56,953 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-76
+2026-11-29 19:18:56,953 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-76
+2026-11-29 19:18:56,971 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-47
+2026-11-29 19:18:56,971 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-47
+2026-11-29 19:18:57,016 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-94
+2026-11-29 19:18:57,017 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-94
+2026-11-29 19:18:57,020 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-11
+2026-11-29 19:18:57,020 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-11
+2026-11-29 19:18:57,021 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-42
+2026-11-29 19:18:57,021 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-42
+2026-11-29 19:18:57,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-22
+2026-11-29 19:18:57,024 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-22
+2026-11-29 19:18:57,048 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-69
+2026-11-29 19:18:57,048 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-69
+2026-11-29 19:18:57,049 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-64
+2026-11-29 19:18:57,049 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-64
+2026-11-29 19:18:57,054 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-62
+2026-11-29 19:18:57,054 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-62
+2026-11-29 19:18:57,060 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-23
+2026-11-29 19:18:57,060 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-23
+2026-11-29 19:18:57,069 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-50
+2026-11-29 19:18:57,069 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-50
+2026-11-29 19:18:57,090 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-30
+2026-11-29 19:18:57,090 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-30
+2026-11-29 19:18:57,115 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-26
+2026-11-29 19:18:57,115 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-26
+2026-11-29 19:18:57,123 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-61
+2026-11-29 19:18:57,123 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-61
+2026-11-29 19:18:57,137 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-55
+2026-11-29 19:18:57,138 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-55
+2026-11-29 19:18:57,140 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-87
+2026-11-29 19:18:57,141 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-87
+2026-11-29 19:18:57,143 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-39
+2026-11-29 19:18:57,143 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-39
+2026-11-29 19:18:57,147 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-43
+2026-11-29 19:18:57,147 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-43
+2026-11-29 19:18:57,150 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-33
+2026-11-29 19:18:57,150 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-33
+2026-11-29 19:18:57,166 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-79
+2026-11-29 19:18:57,166 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-79
+2026-11-29 19:18:57,172 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-41
+2026-11-29 19:18:57,173 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-41
+2026-11-29 19:18:57,175 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-8
+2026-11-29 19:18:57,176 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-8
+2026-11-29 19:18:57,184 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-66
+2026-11-29 19:18:57,185 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-66
+2026-11-29 19:18:57,187 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-59
+2026-11-29 19:18:57,187 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-59
+2026-11-29 19:18:57,191 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-80
+2026-11-29 19:18:57,192 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-80
+2026-11-29 19:18:57,199 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-92
+2026-11-29 19:18:57,199 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-90
+2026-11-29 19:18:57,199 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-92
+2026-11-29 19:18:57,199 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-90
+2026-11-29 19:18:57,211 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-96
+2026-11-29 19:18:57,211 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-96
+2026-11-29 19:18:57,281 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-19
+2026-11-29 19:18:57,281 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-19
+2026-11-29 19:18:57,285 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-29
+2026-11-29 19:18:57,285 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-29
+2026-11-29 19:18:57,285 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-60
+2026-11-29 19:18:57,285 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-60
+2026-11-29 19:18:57,291 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-10
+2026-11-29 19:18:57,291 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-10
+2026-11-29 19:18:57,295 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-13
+2026-11-29 19:18:57,296 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-13
+2026-11-29 19:18:57,301 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-83
+2026-11-29 19:18:57,301 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-97
+2026-11-29 19:18:57,301 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-83
+2026-11-29 19:18:57,301 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-97
+2026-11-29 19:18:57,303 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Library load 1-37
+2026-11-29 19:18:57,303 INFO o.a.j.t.JMeterThread: Thread finished: Library load 1-37
+2026-11-29 19:18:57,304 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-29 19:18:57,304 INFO o.a.j.s.FileServer: Close: book-ids.csv
+2026-11-29 19:18:57,309 INFO o.a.j.r.Summariser: summary +    307 in 00:00:52 =    5.9/s Avg: 20163 Min:     1 Max: 50235 Err:     0 (0.00%) Active: 0 Started: 100 Finished: 100
+2026-11-29 19:18:57,310 INFO o.a.j.r.Summariser: summary =    446 in 00:01:04 =    7.0/s Avg: 13969 Min:     1 Max: 50235 Err:    46 (10.31%)
+2026-11-29 19:18:57,310 INFO o.a.j.JMeter: Generating Dashboard
+2026-11-29 19:18:57,310 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-11-29 19:18:57,340 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-11-29 19:18:57,522 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-11-29 19:18:57,522 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-11-29 19:18:57,531 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-11-29 19:18:57,531 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-11-29 19:18:57,542 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-11-29 19:18:57,544 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-11-29 19:18:57,544 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-11-29 19:18:57,544 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-11-29 19:18:57,597 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-11-29 19:18:57,598 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-11-29 19:18:57,598 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-11-29 19:18:57,598 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-11-29 19:18:57,607 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-11-29 19:18:57,608 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 3122 samples
+2026-11-29 19:18:57,608 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-11-29 19:18:57,609 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-11-29 19:18:57,609 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-11-29 19:18:57,609 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-11-29 19:18:57,610 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-11-29 19:18:57,610 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-11-29 19:18:57,612 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-11-29 19:18:57,613 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-11-29 19:18:57,614 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-11-29 19:18:57,615 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-11-29 19:18:57,615 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 6690 samples
+2026-11-29 19:18:57,615 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 1338 samples
+2026-11-29 19:18:57,615 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 446 samples
+2026-11-29 19:18:57,616 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 446 samples produced in 246ms on channel 0
+2026-11-29 19:18:57,616 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-11-29 19:18:57,727 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-11-29 19:18:57,727 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-11-29 19:18:57,728 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-11-29 19:18:57,728 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-11-29 19:18:57,730 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\amirb\AppData\Local\Temp\stage4-tools\baseline\jmeter-warmup-c100-20261129-191633-793-attempt2\dashboard\statistics.json
+2026-11-29 19:18:57,791 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-11-29 19:18:57,794 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\amirb\AppData\Local\Temp\stage4-tools\baseline\jmeter-warmup-c100-20261129-191633-793-attempt2\dashboard
+2026-11-29 19:18:57,928 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\amirb\AppData\Local\Temp\stage4-tools\baseline\jmeter-warmup-c100-20261129-191633-793-attempt2\dashboard, creating folder structure
+2026-11-29 19:18:57,932 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\Users\amirb\AppData\Local\Temp\stage4-tools\jmeter\apache-jmeter-5.6.3\bin\report-template' to 'C:\Users\amirb\AppData\Local\Temp\stage4-tools\baseline\jmeter-warmup-c100-20261129-191633-793-attempt2\dashboard', got message: C:\Users\amirb\AppData\Local\Temp\stage4-tools\baseline\jmeter-warmup-c100-20261129-191633-793-attempt2\dashboard, found non empty folder with following content [C:\Users\amirb\AppData\Local\Temp\stage4-tools\baseline\jmeter-warmup-c100-20261129-191633-793-attempt2\dashboard\statistics.json], will be ignored
+2026-11-29 19:18:58,327 INFO o.a.j.JMeter: Dashboard generated

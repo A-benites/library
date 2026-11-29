@@ -1,0 +1,102 @@
+2026-11-29 19:15:09.561 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'books'
+2026-11-29 19:15:09.791 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `books` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `title` VARCHAR NOT NULL , `author` VARCHAR NOT NULL , `isbn` VARCHAR NOT NULL , `totalCopies` INTEGER NOT NULL , `availableCopies` INTEGER NOT NULL ) 
+2026-11-29 19:15:09.792 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'members'
+2026-11-29 19:15:09.794 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `members` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `name` VARCHAR NOT NULL , `email` VARCHAR NOT NULL ) 
+2026-11-29 19:15:09.797 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'loans'
+2026-11-29 19:15:09.798 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `loans` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `member_id` INTEGER NOT NULL , `book_id` INTEGER NOT NULL , `loanDate` VARCHAR NOT NULL , `dueDate` VARCHAR NOT NULL , `returnDate` VARCHAR , `returned` BOOLEAN , `overdueFee` DOUBLE PRECISION ) 
+2026-11-29 19:15:09.799 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'reservations'
+2026-11-29 19:15:09.800 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `reservations` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `member_id` INTEGER NOT NULL , `book_id` INTEGER NOT NULL , `reservedAt` VARCHAR NOT NULL , `fulfilled` BOOLEAN ) 
+2026-11-29 19:15:10.319 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - Database initialized
+2026-11-29 19:15:10.331 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - starting the member gRPC server on 127.0.0.1:50051
+2026-11-29 19:15:11.880 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Static file handler added: StaticFileConfig(hostedPath=/, directory=/public, location=CLASSPATH, precompressMaxSize=-1, aliasCheck=null, headers={Cache-Control=max-age=0}, skipFileFunction=null, mimeTypes={}, roles=[]). File system location: '[jar:file:///C:/Users/amirb/AppData/Local/Temp/stage4-tools/dist-stage4/lib/library-2.0.4.jar!/public/, jar:file:///C:/Users/amirb/AppData/Local/Temp/stage4-tools/dist-stage4/lib/library-2.0.4.jar!/public/]'
+2026-11-29 19:15:12.015 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - starting the web server on port 7070
+2026-11-29 19:15:12.138 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Starting Javalin ...
+2026-11-29 19:15:12.145 [34mINFO [0;39m [36morg.eclipse.jetty.server.Server[0;39m - jetty-12.1.12; built: 2026-08-03T22:37:55.389Z; git: 10dd3948f37767b84cc2c62358364f042e51dbbe; jvm 21.0.4+7-LTS
+2026-11-29 19:15:12.220 [34mINFO [0;39m [36mo.e.j.s.DefaultSessionIdManager[0;39m - Session workerName=node0
+2026-11-29 19:15:12.234 [34mINFO [0;39m [36mo.e.j.server.handler.ContextHandler[0;39m - Started oeje10s.ServletContextHandler@1d61c6dc{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@53c68ce{STARTED}}
+2026-11-29 19:15:12.252 [34mINFO [0;39m [36mo.e.j.e.s.ServletContextHandler[0;39m - Started oeje10s.ServletContextHandler@1d61c6dc{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@53c68ce{STARTED}}
+2026-11-29 19:15:12.290 [34mINFO [0;39m [36mo.e.jetty.server.AbstractConnector[0;39m - Started oejs.ServerConnector@75798d03{HTTP/1.1, (http/1.1)}{0.0.0.0:7070}
+2026-11-29 19:15:12.291 [34mINFO [0;39m [36morg.eclipse.jetty.server.Server[0;39m - Started oejs.Server@40f8f5a8{STARTING}[12.1.12,sto=0] @152ms
+2026-11-29 19:15:12.292 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - 
+       __                  ___          _____
+      / /___ __   ______ _/ (_)___     /__  /
+ __  / / __ `/ | / / __ `/ / / __ \      / /
+/ /_/ / /_/ /| |/ / /_/ / / / / / /     / /
+\____/\__,_/ |___/\__,_/_/_/_/ /_/     /_/
+
+       https://javalin.io/documentation
+
+2026-11-29 19:15:12.295 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Javalin started in 274ms \o/
+2026-11-29 19:15:12.302 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Listening on http://localhost:7070/
+2026-11-29 19:15:12.318 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - You are running Javalin 7.2.3 (released August 11, 2026).
+2026-11-29 19:15:12.318 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - Library application started on port 7070
+[32.733s][warning][gc,alloc] JettyServerThreadPool-96: Retried waiting for GCLocker too often allocating 139601 words
+2026-11-29 19:15:38.573 [1;31mERROR[0;39m [36mio.javalin.Javalin[0;39m - Fatal error occurred while servicing http-request
+java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.Arrays.copyOfRange(Arrays.java:3856)
+	at java.base/java.lang.String.<init>(String.java:4788)
+	at java.base/java.lang.String.<init>(String.java:1507)
+	at java.base/java.lang.StringBuilder.toString(StringBuilder.java:475)
+	at com.fasterxml.jackson.core.util.TextBuffer.contentsAsString(TextBuffer.java:503)
+	at com.fasterxml.jackson.core.io.SegmentedStringWriter.getAndClear(SegmentedStringWriter.java:114)
+	at com.fasterxml.jackson.databind.ObjectMapper.writeValueAsString(ObjectMapper.java:4147)
+	at io.javalin.json.JavalinJackson.toJsonString(JavalinJackson.kt:51)
+	at io.javalin.http.Context.json(Context.kt:489)
+	at io.javalin.http.Context.json(Context.kt:492)
+	at cl.ucn.disc.arqsist.library.controller.BookController.lambda$register$0(BookController.java:31)
+	at cl.ucn.disc.arqsist.library.controller.BookController$$Lambda/0x000001bcb22b0cd0.handle(Unknown Source)
+	at io.javalin.router.ParsedEndpoint.handleWithPathParams$javalin(ParsedEndpoint.kt:21)
+	at io.javalin.router.ParsedEndpoint.handle(ParsedEndpoint.kt:15)
+	at io.javalin.http.servlet.DefaultTasks.HTTP$lambda$0$1(DefaultTasks.kt:57)
+	at io.javalin.http.servlet.DefaultTasks$$Lambda/0x000001bcb2381e30.handle(Unknown Source)
+	at io.javalin.http.servlet.JavalinServlet.handleTask(JavalinServlet.kt:108)
+	at io.javalin.http.servlet.JavalinServlet.handleSync(JavalinServlet.kt:72)
+	at io.javalin.http.servlet.JavalinServlet.handle(JavalinServlet.kt:58)
+	at io.javalin.http.servlet.JavalinServlet.service(JavalinServlet.kt:38)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:614)
+	at io.javalin.jetty.JavalinJettyServlet.service(JavalinJettyServlet.kt:49)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:614)
+	at org.eclipse.jetty.ee10.servlet.ServletHolder.handle(ServletHolder.java:754)
+	at org.eclipse.jetty.ee10.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1642)
+	at org.eclipse.jetty.ee10.servlet.ServletHandler$MappedServlet.handle(ServletHandler.java:1556)
+	at org.eclipse.jetty.ee10.servlet.ServletChannel.dispatch(ServletChannel.java:871)
+	at org.eclipse.jetty.ee10.servlet.ServletChannel.handle(ServletChannel.java:449)
+	at org.eclipse.jetty.ee10.servlet.ServletHandler.handle(ServletHandler.java:469)
+	at org.eclipse.jetty.ee10.servlet.SessionHandler.handle(SessionHandler.java:719)
+	at org.eclipse.jetty.server.handler.ContextHandler.handle(ContextHandler.java:1253)
+	at org.eclipse.jetty.server.Handler$Wrapper.handle(Handler.java:794)
+[107.204s][warning][gc,alloc] JettyServerThreadPool-65: Retried waiting for GCLocker too often allocating 139601 words
+2026-11-29 19:16:53.042 [1;31mERROR[0;39m [36mio.javalin.Javalin[0;39m - Fatal error occurred while servicing http-request
+java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.Arrays.copyOfRange(Arrays.java:3856)
+	at java.base/java.lang.String.<init>(String.java:4788)
+	at java.base/java.lang.String.<init>(String.java:1507)
+	at java.base/java.lang.StringBuilder.toString(StringBuilder.java:475)
+	at com.fasterxml.jackson.core.util.TextBuffer.contentsAsString(TextBuffer.java:503)
+	at com.fasterxml.jackson.core.io.SegmentedStringWriter.getAndClear(SegmentedStringWriter.java:114)
+	at com.fasterxml.jackson.databind.ObjectMapper.writeValueAsString(ObjectMapper.java:4147)
+	at io.javalin.json.JavalinJackson.toJsonString(JavalinJackson.kt:51)
+	at io.javalin.http.Context.json(Context.kt:489)
+	at io.javalin.http.Context.json(Context.kt:492)
+	at cl.ucn.disc.arqsist.library.controller.BookController.lambda$register$0(BookController.java:31)
+	at cl.ucn.disc.arqsist.library.controller.BookController$$Lambda/0x000001bcb22b0cd0.handle(Unknown Source)
+	at io.javalin.router.ParsedEndpoint.handleWithPathParams$javalin(ParsedEndpoint.kt:21)
+	at io.javalin.router.ParsedEndpoint.handle(ParsedEndpoint.kt:15)
+	at io.javalin.http.servlet.DefaultTasks.HTTP$lambda$0$1(DefaultTasks.kt:57)
+	at io.javalin.http.servlet.DefaultTasks$$Lambda/0x000001bcb2381e30.handle(Unknown Source)
+	at io.javalin.http.servlet.JavalinServlet.handleTask(JavalinServlet.kt:108)
+	at io.javalin.http.servlet.JavalinServlet.handleSync(JavalinServlet.kt:72)
+	at io.javalin.http.servlet.JavalinServlet.handle(JavalinServlet.kt:58)
+	at io.javalin.http.servlet.JavalinServlet.service(JavalinServlet.kt:38)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:614)
+	at io.javalin.jetty.JavalinJettyServlet.service(JavalinJettyServlet.kt:49)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:614)
+	at org.eclipse.jetty.ee10.servlet.ServletHolder.handle(ServletHolder.java:754)
+	at org.eclipse.jetty.ee10.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1642)
+	at org.eclipse.jetty.ee10.servlet.ServletHandler$MappedServlet.handle(ServletHandler.java:1556)
+	at org.eclipse.jetty.ee10.servlet.ServletChannel.dispatch(ServletChannel.java:871)
+	at org.eclipse.jetty.ee10.servlet.ServletChannel.handle(ServletChannel.java:449)
+	at org.eclipse.jetty.ee10.servlet.ServletHandler.handle(ServletHandler.java:469)
+	at org.eclipse.jetty.ee10.servlet.SessionHandler.handle(SessionHandler.java:719)
+	at org.eclipse.jetty.server.handler.ContextHandler.handle(ContextHandler.java:1253)
+	at org.eclipse.jetty.server.Handler$Wrapper.handle(Handler.java:794)
