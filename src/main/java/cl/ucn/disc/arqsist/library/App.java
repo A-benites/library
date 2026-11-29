@@ -51,7 +51,8 @@ public final class App {
      * @throws Exception if database initialization or server startup fails
      */
     public static void main(String[] args) throws Exception {
-        Database db = new Database("jdbc:sqlite:database.db");
+        String jdbcUrl = System.getenv().getOrDefault("DB_URL", "jdbc:sqlite:database.db");
+        Database db = new Database(jdbcUrl);
         db.seedIfEmpty();
         log.info("Database initialized");
 
