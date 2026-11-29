@@ -1,0 +1,36 @@
+# Project current state
+
+## Runtime and build
+
+- Project Library targets Java 21. The verified runtime is Temurin 21.0.4+7-LTS at `C:\Users\amirb\jdk-21`.
+- Gradle Wrapper is 9.7.1. The Stage 4 build and tests passed using that JDK; `App.class` has class-file major version 65.
+- The application benchmark runs with `-Xms512m -Xmx512m` and listens on port 7070.
+
+## Stage 4 decision and implementation
+
+- Stage 4 selected exactly one technique: database pagination for `GET /books`. Baseline Javalin already compressed
+  responses with gzip, so compression was not selected. In-process caching remains unimplemented.
+- The endpoint defaults to `page=1`, `size=20`, limits size to 100, orders by ID, returns `items/page/size/total`,
+  and responds 400 to invalid query parameters. The frontend requests at most 100 books and displays the total count.
+- `BenchmarkSeed` creates the dedicated ignored `database-bench.db` and `docs/bench/book-ids.csv`; do not use or
+  overwrite the user's `database.db`.
+
+## Benchmark outcome
+
+- Host: Windows 11 Home build 26300, AMD Ryzen 7 4800H, 8 cores / 16 logical CPUs, 35.4 GiB RAM.
+- Dataset: 10,000 books, 1,000 members, 5,000 loans (1,000 overdue), and 1,000 reservations.
+- Primary metric: JMeter `GET /books` p95 at concurrency 50, median of three runs. It changed from 6,191.75 ms to
+  106 ms (98.29% lower); the 6,085.75 ms improvement is above the 1,306 ms baseline run spread and the 20% target.
+- Median response bytes changed from 83,057 to 463. All measured c1/c10/c50 after JMeter runs had zero errors.
+- Baseline c100 is invalid because Jackson exhausted the fixed 512 MB heap serializing the unpaginated catalog.
+  After c100 completed, but its three `GET /books` error rates were 23%, 8%, and 13.5% (connection refused); report
+  those values and do not present c100 as a clean before/after comparison.
+- Full results, raw JTLs, run summaries, limitations, and charts are in `docs/benchmark-stage-4.md` and
+  `docs/bench/`.
+
+## Validation and next step
+
+- Verified with `.\gradlew.bat test build installDist` and a forced rerun `.\gradlew.bat test --rerun-tasks` under JDK 21.
+- `docs/prompts-stage-4.md` records the detailed Stage 4 prompt, requested model name, changed files, and small commits.
+- Continue with Stage 5 from the refactor specification. Keep `.idea/`, `jmeter.log`, `database.db`, and
+  `database-bench.db*` out of version control.
