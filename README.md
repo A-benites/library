@@ -147,7 +147,7 @@ loans, and a reservation. Open the application at http://localhost:7070.
 
 | Method | Path                         | Description                                     |
 |--------|------------------------------|-------------------------------------------------|
-| GET    | `/books`                     | List all books                                  |
+| GET    | `/books`                     | List a page (`?page=1&size=20`; size 1–100) |
 | POST   | `/books`                     | Add a book `{title, author, isbn, totalCopies}` |
 | GET    | `/books/{id}`                | Get one book                                    |
 | GET    | `/members`                   | List all members                                |
@@ -197,6 +197,25 @@ Reserve and then fulfill a reservation:
 curl -X POST "http://localhost:7070/reservations?memberId=1&bookId=1"
 curl -X POST http://localhost:7070/reservations/1/fulfill
 ```
+
+## Performance (Stage 4)
+
+`GET /books` returns a JSON page with `items`, `page`, `size`, and `total`. The page number is one-based; `page`
+defaults to `1`, `size` defaults to `20`, and `size` is limited to 1–100. For example:
+
+```bash
+curl "http://localhost:7070/books?page=2&size=50"
+```
+
+The Stage 4 benchmark compares the unpaginated baseline with this pagination change. It records three ApacheBench and
+three JMeter runs at concurrency 1, 10, 50, and 100, with a fresh server per concurrency and one warm-up per tool.
+The run plan and command-line orchestrator are in `docs/bench/library.jmx` and `docs/bench/run-benchmark.ps1`; seed
+the dedicated benchmark database and CSV once with `.\gradlew.bat seedBench`. The benchmark database is separate
+from `database.db`.
+
+See [the Stage 4 benchmark report](docs/benchmark-stage-4.md) for the environment, results, charts, limitations, and
+reproduction commands. JTL files and per-run JMeter statistics are retained under `docs/bench/baseline` and
+`docs/bench/after`.
 
 ## gRPC API
 
