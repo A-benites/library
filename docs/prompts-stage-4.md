@@ -88,7 +88,7 @@ El baseline ya emitía gzip. Tras la paginación, c50 tuvo p95 mediano 106 ms (r
   `docs/memory/CURRENT.md`.
 - Exclusiones locales: `.idea/`, `jmeter.log`, `database.db` y `database-bench.db*` no se versionan.
 
-**Commits pequeños creados durante el trabajo:**
+**Commits pequeños de implementación, evidencia e informe:**
 
 | Commit | Propósito |
 |---|---|
@@ -100,4 +100,5 @@ El baseline ya emitía gzip. Tras la paginación, c50 tuvo p95 mediano 106 ms (r
 | `fa8b661` | Evidencia after para las cuatro concurrencias |
 | `c99891a` | README, informe final y gráficas de benchmark |
 
-El apéndice y `docs/memory/CURRENT.md` quedan en un commit de documentación separado después de la verificación final.
+Después de `c99891a`, el apéndice y `docs/memory/CURRENT.md` se guardaron en commits documentales pequeños e
+independientes tras la verificación final; sus hashes aparecen en el historial Git.
