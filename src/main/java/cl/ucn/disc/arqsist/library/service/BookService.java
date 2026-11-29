@@ -39,6 +39,26 @@ public final class BookService {
     }
 
     /**
+     * Returns a validated page of books in ascending ID order.
+     *
+     * @param page the one-based page number
+     * @param size the number of books per page, from 1 to 100
+     * @return the page contents and total catalog size
+     * @throws IllegalArgumentException if the page or size is outside its contract
+     */
+    public Page<Book> listPage(int page, int size) {
+        if (page < 1) {
+            throw new IllegalArgumentException("page must be >= 1");
+        }
+        if (size < 1 || size > 100) {
+            throw new IllegalArgumentException("size must be between 1 and 100");
+        }
+        long total = dao.count();
+        long offset = (long) (page - 1) * size;
+        return new Page<>(dao.listPage(offset, size), page, size, total);
+    }
+
+    /**
      * Finds a book by its primary key.
      *
      * @param id the book's primary key
