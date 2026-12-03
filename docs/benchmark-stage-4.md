@@ -131,3 +131,28 @@ To rerun the after stage from a clean checkout, set `JAVA_HOME` to JDK 21, run `
 then invoke `.\docs\bench\run-benchmark.ps1 -Stage after -JMeterPath <path-to-jmeter.bat> -ApacheBenchPath <path-to-ab.exe>`.
 For a valid baseline reproduction, use the pre-pagination revision `6507983` with a fresh benchmark database; preserve
 the database across the baseline and after runs.
+
+## c100 recheck — 3 December 2026
+
+The recheck used the pre-pagination revision 409c43f and the paginated revision ce8ed06, built with Temurin 21.
+Both used the same existing benchmark database, the same four JMeter samplers, 100 threads with no ramp-up,
+and a fixed 512 MB application heap. Under the PDF's criterion, only runs with zero errors qualify.
+
+| JMeter run | Global errors | GET /books errors | Status |
+|---|---:|---:|---|
+| Baseline 1 | 108/400 (27.00%) | 24/100 (24%) | Rejected |
+| Baseline 2 | 146/400 (36.50%) | 46/100 (46%) | Rejected |
+| Baseline 3 | 113/400 (28.25%) | 38/100 (38%) | Rejected |
+| After, initial measured attempt | 144/400 (36.00%) | 44/100 (44%) | Rejected |
+
+The baseline logged a Java heap OOM during ApacheBench warm-up. The JMeter runs recorded refused
+connections on GET /books and response timeouts on GET /loans/overdue. The original c50 comparison is unchanged.
+
+ApacheBench completed one valid baseline run (2,000 requests, zero failures, 5.03 req/s).
+The second run was stopped after a prolonged interruption and the third was not started. The
+paginated recheck produced one measured JMeter attempt, in addition to the three rejected
+November measurements and the three successful November ApacheBench runs. Neither revision
+has a complete, zero-error c100 JMeter series. The table above is diagnostic evidence.
+
+- [Baseline recheck evidence](bench/baseline/c100-recheck-20261203/)
+- [Paginated recheck evidence](bench/after/c100-recheck-20261203/)

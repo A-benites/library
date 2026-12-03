@@ -34,3 +34,13 @@
 - `docs/prompts-stage-4.md` records the detailed Stage 4 prompt, requested model name, changed files, and small commits.
 - Continue with Stage 5 from the refactor specification. Keep `.idea/`, `jmeter.log`, `database.db`, and
   `database-bench.db*` out of version control.
+
+## c100 recheck, 2026-12-03
+
+- Baseline JMeter failed all three measured runs (27.00%, 36.50%, 28.25% global errors). The fixed heap
+  again produced an OOM during ApacheBench warm-up. One measured ApacheBench run passed at 5.03 req/s.
+  A prolonged interruption invalidated the next run.
+- The paginated recheck had 36.00% global errors in its measured attempt (44 refused book requests and
+  100 overdue-loan response timeouts). It does not qualify for the PDF's zero-error requirement.
+- The Stage 4 appendix preserves the available user messages verbatim and labels the technical prompts reconstructed
+  from Git and the specification. The c50 acceptance result remains valid.
