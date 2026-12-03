@@ -53,3 +53,16 @@
   Direct IPv4 did not resolve the refused connections or the mixed-load response timeouts.
 - Original measured HTML dashboards are archived by stage. The runner now rejects JMeter results
   with any errors and leaves rejected attempts under its temporary evidence directory.
+
+## Diagnóstico de la causa de c100
+
+- En la versión paginada, una cola TCP de 256 eliminó los rechazos en una corrida. Los 100 errores restantes
+  fueron tiempos de espera de /loans/overdue. La captura mostró 99 de 100 trabajadores de esa ruta esperando
+  el monitor de la misma conexión SQLite.
+- La cola de 256 más el filtro de préstamos vencidos en SQL obtuvo 800 muestras sin errores en una corrida
+  exploratoria a 512 MB. Los cambios se probaron en copias aisladas. La serie oficial de c100 sigue pendiente.
+- El informe para revisión docente está en docs/informe-c100-stage-4.md.
+
+- In the unpaginated experimental build, the run with fewer HTTP workers recorded no OOM but still gave
+  53/533 HTTP connection closures. Extending the connector idle timeout reproduced heap exhaustion in
+  ApacheBench warm-up. The original baseline c100 remains unqualified.

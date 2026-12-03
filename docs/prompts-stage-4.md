@@ -136,3 +136,19 @@ dashboards HTML y los rangos de las corridas válidas.
 **Archivos** — docs/bench/run-benchmark.ps1, docs/bench/baseline/jmeter-dashboards.zip,
 docs/bench/after/jmeter-dashboards.zip, docs/benchmark-stage-4.md, docs/prompts-stage-4.md,
 docs/memory/CURRENT.md y la evidencia del reintento IPv4.
+
+## 5. Diagnosticar el fallo de c100
+
+**Modelo de esta revisión** — gpt-6.2-sol
+
+**Mensaje literal del usuario**
+
+> intenta solucionar lo de que no pasan, buscando como solucionarlo, en caso de que no pueda solucionarse, entrega un informe de porque para que el profesor lo revise
+
+**Trabajo realizado** — Se reprodujeron y separaron los fallos de TCP, memoria y acceso a SQLite. Se probaron una
+cola TCP mayor, el filtro de préstamos vencidos en SQL y un límite de trabajadores HTTP en copias aisladas.
+Se conservaron los parches, los JTL y las capturas de hilos. El informe de revisión distingue los experimentos
+de la serie oficial exigida por la pauta.
+
+**Archivos** — docs/informe-c100-stage-4.md, docs/benchmark-stage-4.md, docs/prompts-stage-4.md,
+docs/memory/CURRENT.md y la evidencia bajo docs/bench/.

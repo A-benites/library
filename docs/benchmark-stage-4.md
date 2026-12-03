@@ -208,3 +208,9 @@ All six measured IPv4 runs were rejected. Refused connections persisted with IPv
 overdue-loan sampler reached its response timeout under mixed load. The c50 result is still the
 primary comparison. See [baseline IPv4 evidence](bench/baseline/c100-ipv4-512m/) and
 [paginated IPv4 evidence](bench/after/c100-ipv4-512m/).
+
+## Follow-up diagnosis
+
+The [instructor review report](informe-c100-stage-4.md) separates the baseline heap failure, initial TCP
+connection refusals, and SQLite contention. It links the experimental patches, raw samples, and thread captures.
+Those experiments use the required 512 MB heap and do not replace the original acceptance measurements.
