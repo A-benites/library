@@ -74,3 +74,10 @@
   and an SQL filter for overdue loans. The original Stage 3 c100 result remains a separate record.
 - The adjusted c100 comparison had lower p50 and response bytes after pagination, but its p95
   rose from 31,078.05 ms to 40,879 ms. See docs/informe-c100-stage-4.md for the evidence and caveats.
+
+## GUI plan recheck
+
+- The JMX was rebuilt with a new GUI-created Thread Group and merged sampler, configuration, and listener
+  components. It was saved by JMeter 5.6.3.
+- The unmodified baseline at c100 rejected three warm-ups at 512 MB (8.25%, 15.75%, 9.25%). The complete
+  zero-error c100 series remains available as a shared-configuration experiment.

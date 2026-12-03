@@ -223,3 +223,15 @@ adjusted catalog baseline had a median GET /books p95 of 31,078.05 ms, compared 
 after pagination. Median response bytes went from 83,057 to 463. This supplementary experiment
 changes both revisions and does not replace the original Stage 3 baseline or the primary c50
 result. See the [instructor report and complete evidence](informe-c100-stage-4.md#repetición-con-configuración-común-a-512-mb).
+
+## GUI plan reconstruction and original baseline recheck
+
+The current JMX was saved in JMeter 5.6.3 after creating the Thread Group and configuring its
+load parameters in the GUI. The existing HTTP, CSV, and listener elements were incorporated
+with Merge. The unmodified baseline at 512 MB rejected three c100 JMeter warm-ups with
+8.25%, 15.75%, and 9.25% errors. Its [raw evidence](bench/baseline/c100-gui-plan/) is separate
+from the zero-error runs with the shared experimental configuration.
+
+The saved GUI plan passed a 60-second c10 command-line check on the paginated revision. The
+[validation evidence](bench/after/gui-plan-check/) contains 220 zero-error samples across all four
+routes, distinct detail IDs loaded via CSV, and the complete dashboard. This is a plan check.

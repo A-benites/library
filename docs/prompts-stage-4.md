@@ -1,8 +1,23 @@
 # Apéndice D — Registro de prompts de Stage 4
 
 Las citas reproducen los mensajes del usuario. Los bloques de trabajo describen por separado las instrucciones
-técnicas reconstruidas a partir del PDF, el código, el informe y el historial Git. El nombre de modelo se registra
-como GPT-6 Luna según la convención solicitada para la entrega.
+técnicas reconstruidas a partir del PDF, el código, el informe y el historial Git. La tabla distingue el identificador verificable de la etiqueta solicitada para la entrega.
+
+## Índice literal por turno
+
+| # | Modelo | Mensaje exacto del usuario | Archivos modificados |
+|---:|---|---|---|
+| 1 | GPT-6 Luna (etiqueta solicitada; ID de ejecución no verificable) | Ahora vamos con el stage 4, de la misma forma que hicimos el anterior | [Implementación, evidencia e informe](#1-continuar-el-stage-4) |
+| 2 | gpt-6.2-sol | Revisa el pdf que se adjunto para verificar si se cumple con todo lo que se pide | Ninguno. Auditoría en el chat. |
+| 3 | gpt-6.2-sol | hagamos la c100 y ademas crea un registro de prompts para todo lo ya implementado, de la misma manera que esta en los stages anteriores, puedes basarte en la carpeta donde estan los prompts de las carpetas anteriores | [Registro y primer reintento](#3-repetir-c100-y-completar-el-registro) |
+| 4 | gpt-6.2-sol | Agregale mas memoria entonces, si quieres hasta 4g pero quiero que este todo listo | Cambio provisional en run-benchmark.ps1, revertido antes de cualquier commit. |
+| 5 | gpt-6.2-sol | espera, si pide 512, hagamoslo solo con eso pero dice que tiene que pasar todas las pruebas o que tenemos que hacer que pase? | Se revirtió el cambio provisional. |
+| 6 | gpt-6.2-sol | intenta hacer lo que pide el pdf, en caso de que no se cumpla, intenta hacer que al menos intenten pasar | [Reintento IPv4, verificación y dashboards](#4-mantener-el-heap-de-la-pauta-y-reintentar-la-aceptación) |
+| 7 | gpt-6.2-sol | intenta solucionar lo de que no pasan, buscando como solucionarlo, en caso de que no pueda solucionarse, entrega un informe de porque para que el profesor lo revise | [Diagnóstico, parches e informe](#5-diagnosticar-el-fallo-de-c100) |
+| 8 | gpt-6.2-sol | ya cumple con todo lo que se pide en el pdf | Ninguno. Revisión de pendientes en el chat. |
+| 9 | gpt-6.2-sol | intenta realizarlo | [Serie completa con ajustes comunes](#6-repetir-la-serie-con-ajustes-compartidos) |
+| 10 | gpt-6.2-sol | ahora ya esta todo listo, los commits, prompts y cosas que se piden | Ninguno. Resumen en el chat. |
+| 11 | gpt-6.2-sol | entonces haz lo que pide la pauta | [Reconstrucción en JMeter y verificación del baseline](#7-reconstruir-el-plan-en-la-interfaz) |
 
 ## 1. Continuar el Stage 4
 
@@ -82,7 +97,7 @@ docs/prompts-stage-4.md y docs/memory/CURRENT.md.
 
 ## 2. Auditar la entrega
 
-**Modelo registrado** — GPT-6 Luna
+**Modelo de ejecución** — gpt-6.2-sol
 
 **Mensaje literal del usuario**
 
@@ -94,7 +109,7 @@ en el chat y no modificó archivos.
 
 ## 3. Repetir c100 y completar el registro
 
-**Modelo registrado** — GPT-6 Luna
+**Modelo de ejecución** — gpt-6.2-sol
 
 **Mensaje literal del usuario**
 
@@ -168,3 +183,19 @@ calentamientos y se separaron los resultados del baseline original.
 
 **Archivos** — docs/informe-c100-stage-4.md, docs/benchmark-stage-4.md, docs/memory/CURRENT.md,
 docs/prompts-stage-4.md y docs/bench/{baseline,after}/c100-common20/.
+
+## 7. Reconstruir el plan en la interfaz
+
+**Modelo de ejecución** — gpt-6.2-sol
+
+**Mensaje literal del usuario**
+
+> entonces haz lo que pide la pauta
+
+**Trabajo realizado** — Se creó un Test Plan vacío en JMeter 5.6.3 y se añadió y configuró el Thread
+Group desde la interfaz. Con Merge se incorporaron los componentes HTTP, CSV y listeners ya verificados.
+El archivo resultante se guardó desde la interfaz y se verificó por CLI con la revisión original y
+el límite de memoria de la pauta.
+
+**Archivos** — docs/bench/library.jmx, docs/prompts-stage-4.md, docs/benchmark-stage-4.md,
+docs/informe-c100-stage-4.md, docs/memory/CURRENT.md y los registros de la nueva verificación.

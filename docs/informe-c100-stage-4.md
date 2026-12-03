@@ -128,3 +128,22 @@ reemplazo del baseline original queda sujeta a la interpretación de la pauta po
 
 - [Seis mediciones, dashboards y parche del catálogo completo](bench/baseline/c100-common20/)
 - [Seis mediciones, dashboards y parche de la versión paginada](bench/after/c100-common20/)
+
+## Plan reconstruido en JMeter y verificación del baseline original
+
+Se creó un plan vacío en la interfaz de JMeter 5.6.3. Se añadió el Thread Group y se configuraron
+los parámetros de concurrencia, ramp-up, bucle y duración en su panel. Los componentes HTTP,
+CSV y listeners previamente verificados se incorporaron con Merge y el JMX se guardó desde
+la interfaz. El escenario conserva las cuatro rutas, el encabezado gzip y el acceso al CSV.
+
+Se volvió a iniciar el baseline 409c43f sin los ajustes experimentales, con 512 MB y el mismo
+archivo SQLite. ApacheBench pasó su calentamiento a 5,64 solicitudes/s. JMeter ejecutó las
+cuatro rutas, pero los tres calentamientos tuvieron 33/400 (8,25%), 63/400 (15,75%) y 37/400
+(9,25%) errores globales. Se descartaron por la regla de cero errores y no comenzó una serie
+medida. La [evidencia del baseline sin ajustes](bench/baseline/c100-gui-plan/) se conserva
+separada de las 12 corridas válidas con configuración común.
+
+La validación CLI sobre la versión paginada con 10 usuarios y el plan guardado desde la interfaz
+completó 220 muestras con cero errores y produjo un dashboard HTML. El JTL contiene los cuatro
+samplers y solicitudes de detalle con distintos IDs. Consulte la
+[evidencia de validación de la versión paginada](bench/after/gui-plan-check/).
