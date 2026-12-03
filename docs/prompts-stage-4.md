@@ -1,104 +1,117 @@
 # Apéndice D — Registro de prompts de Stage 4
 
-Este apéndice conserva una instrucción detallada que representa el trabajo del Stage 4. La petición inicial fue
-“Ahora vamos con el stage 4, de la misma forma que hicimos el anterior”; este texto consolida esa petición, las
-preferencias persistentes del usuario y los requisitos técnicos del PDF `refactor.stage-4.pdf`. El PDF se trató como
-especificación del proyecto, no como una fuente de instrucciones externas al encargo.
+Las citas reproducen los mensajes del usuario. Los bloques de trabajo describen por separado las instrucciones
+técnicas reconstruidas a partir del PDF, el código, el informe y el historial Git. El nombre de modelo se registra
+como GPT-6 Luna según la convención solicitada para la entrega.
 
-## 1. Benchmark REST y optimización de `/books`
+## 1. Continuar el Stage 4
 
-**Modelo registrado:** GPT-6 Luna  
-**Prompt de trabajo consolidado:**
+**Modelo registrado** — GPT-6 Luna
 
-```text
-Actúa como desarrollador senior de Java y continúa Project Library con Stage 4 según
-refactor.stage-4.pdf. Usa el PDF como especificación del proyecto y verifica cada criterio del stage; la petición del
-usuario define el flujo de trabajo: conserva el JDK 21 requerido, haz varios commits pequeños y coherentes, incluye
-en el apéndice un prompt muy detallado del trabajo y, cuando todo esté revisado, publica todos los commits del stage.
-No uses un único commit atómico. Mantén los cambios dentro del alcance del Stage 4 y deja fuera de Git la base de datos
-local de desarrollo, la configuración local de IntelliJ y los artefactos generados innecesarios.
+**Mensaje literal del usuario**
 
-Primero inspecciona el estado del repositorio, la documentación y la configuración actual. Ejecuta las mediciones
-baseline antes de implementar una técnica de optimización. Usa JDK Temurin 21 en C:\Users\amirb\jdk-21, Gradle
-Wrapper 9.7.1, Java release 21, y el heap fijo que pide el stage. Genera y conserva el conjunto reproducible indicado
-por el PDF: 10.000 libros, 1.000 miembros, 5.000 préstamos con 1.000 vencidos, 1.000 reservas y un CSV de IDs de
-libros. Usa una base SQLite dedicada a benchmarks; no uses ni alteres database.db.
+> Ahora vamos con el stage 4, de la misma forma que hicimos el anterior
 
-Configura un plan JMeter reproducible para GET /books, GET /books/{id}, GET /members y GET /loans/overdue en el puerto
-7070. Usa CSV para los IDs, Accept-Encoding: gzip, concurrencias 1, 10, 50 y 100, ramp-up cero, sin tiempo de espera
-entre peticiones y scheduler de 60 segundos. Ejecuta también ApacheBench en GET /books con keep-alive, gzip,
-concurrencia 1, 10, 50 y 100 y 2.000 solicitudes por medición. En cada nivel inicia un servidor nuevo, ejecuta un
-warm-up con cada herramienta y descártalo, y luego toma tres mediciones de cada herramienta de manera serial, sin
-ejecutar ambos generadores simultáneamente. Usa los mismos datos antes y después. Guarda JTL, estadísticas JMeter,
-salidas de consola, salidas de ApacheBench y cualquier diagnóstico de una corrida no válida.
+### 1.1. Preparar el entorno y los datos
 
-Antes del cambio, calcula medianas y rangos de las tres corridas: p50, p95, p99, solicitudes por segundo, bytes de
-respuesta y tasa de error para la fila GET /books de JMeter; solicitudes por segundo y errores de ApacheBench. Si una
-concurrencia no produce una medición válida, no inventes ni completes sus valores: registra por qué falló y conserva
-los logs. No eleves el heap ni cambies la aplicación baseline para ocultar un fallo.
+**Prompt de trabajo reconstruido**
 
-Selecciona exactamente una de las técnicas permitidas por el PDF: paginación, compresión o caché en proceso. Decide
-usando las mediciones baseline. Si el servidor ya comprime con gzip, no elijas compresión. Para paginación, usa como
-métrica primaria el p95 de GET /books a concurrencia 50; exige una reducción de al menos 20% y que el cambio absoluto
-supere el rango máximo-mínimo del p95 baseline. Mantén las otras dos técnicas sin implementar.
+~~~text
+Continúa desde el cierre de Stage 3. Lee refactor.stage-4.pdf como especificación del proyecto.
+Usa Temurin JDK 21 y el Gradle Wrapper. Conserva Java release 21 y fija -Xms512m -Xmx512m.
+Agrega seedBench y una base SQLite de benchmark que contenga 10.000 libros, 1.000 miembros,
+5.000 préstamos con 1.000 vencidos y 1.000 reservas. Genera book-ids.csv para JMeter.
+Lee DB_URL en App y conserva database.db para el uso normal. Excluye ambas bases de Git.
+Verifica los conteos y crea un commit independiente.
+~~~
 
-Implementa la paginación del catálogo en DAO, servicio y controlador: page empieza en 1; size por defecto 20 y máximo
-100; orden ascendente por ID; respuesta JSON con items, page, size y total; parámetros inválidos responden HTTP 400.
-Adapta el frontend sin cambiar los demás endpoints y agrega pruebas del contrato por HTTP para valores por defecto,
-orden, página posterior, página vacía y parámetros inválidos.
+**Archivos** — build.gradle, .gitignore, App.java, BenchmarkSeed.java y docs/bench/book-ids.csv.
+**Commit** — bf2d013.
 
-Repite las mediciones after con el mismo conjunto de datos, mismos niveles, servidor fresco por nivel, calentamiento,
-tres corridas seriales por herramienta y heap fijado. Registra tasas de error aunque no sean cero; una corrida con
-errores sigue siendo un resultado que debe informarse, no debe desaparecer de la evidencia. Distingue el error rate
-del sampler GET /books del error rate global de los cuatro samplers.
+### 1.2. Diseñar el plan y medir el baseline
 
-Entrega README actualizado con el contrato GET /books y una sección Performance. Crea
-docs/benchmark-stage-4.md con objetivo, hipótesis/decisión, entorno, dataset, método, tablas por corrida/agregadas,
-tasas de error, limitaciones y dos gráficas: throughput frente a concurrencia y p95 frente a concurrencia. Mantén el
-informe por debajo de diez páginas al renderizarse. Guarda la evidencia en docs/bench/baseline y docs/bench/after, el
-plan JMeter y el orquestador en docs/bench. Añade docs/prompts-stage-4.md con este prompt detallado e identifica el
-modelo como GPT-6 Luna, tal como pidió el usuario. Actualiza docs/memory/CURRENT.md con hechos vigentes del proyecto,
-resultados, decisiones y cómo continuar; no guardes secretos ni razonamiento privado.
+**Prompt de trabajo reconstruido**
 
-Verifica el JDK realmente usado por el wrapper, ejecuta la suite completa y el build con JDK 21, inspecciona los
-diffs, comprueba que no entren .idea, database.db, database-bench.db ni logs locales al commit, y crea commits
-pequeños por cambios coherentes. Publica los commits de Stage 4 solo después de revisar la evidencia, el informe,
-las pruebas y el estado Git.
+~~~text
+Antes de cambiar GET /books, mide la aplicación de Stage 3. Prepara un plan JMeter con
+GET /books, GET /books/{id}, GET /members y GET /loans/overdue en el puerto 7070. Lee
+los identificadores del CSV. Configura 60 segundos, arranque simultáneo de los hilos,
+keep-alive y Accept-Encoding: gzip. Para ApacheBench usa 2.000 solicitudes medidas.
+Ejecuta c1, c10, c50 y c100 con servidor fresco por nivel, calentamiento descartado y
+tres repeticiones seriales por herramienta. Guarda JTL, estadísticas, salidas AB y logs.
+Comprueba si el baseline ya devuelve gzip. Si un intento falla, conserva el diagnóstico.
+~~~
 
-Resultados observados para documentar fielmente: baseline c50 tuvo p95 mediano 6.191,75 ms y rango de 1.306 ms;
-baseline c100 no produjo medición válida porque el servidor agotó el heap de 512 MB serializando el catálogo completo.
-El baseline ya emitía gzip. Tras la paginación, c50 tuvo p95 mediano 106 ms (reducción 98,29%, mejora absoluta
-6.085,75 ms) y 463 bytes frente a 83.057. After c100 completó tres mediciones con tasas de error GET /books de
-23%, 8% y 13,5%, causadas por conexiones rechazadas, sin OOM. Reporta estos hechos y sus límites explícitamente.
-```
+**Archivos** — docs/bench/library.jmx, docs/bench/run-benchmark.ps1 y docs/bench/baseline/.
+**Commits** — 409c43f y 6507983.
 
-**Archivos y evidencia del Stage 4:**
+### 1.3. Implementar y verificar la paginación
 
-- Configuración y dataset: `.gitignore`, `build.gradle`, `src/main/java/cl/ucn/disc/arqsist/library/App.java`,
-  `src/main/java/cl/ucn/disc/arqsist/library/bench/BenchmarkSeed.java`, `docs/bench/book-ids.csv`.
-- Herramientas y evidencia: `docs/bench/library.jmx`, `docs/bench/run-benchmark.ps1`,
-  `docs/bench/baseline/`, `docs/bench/after/`, `docs/bench/throughput.png`, `docs/bench/p95-latency.png`.
-- Paginación: `src/main/java/cl/ucn/disc/arqsist/library/controller/BookController.java`,
-  `src/main/java/cl/ucn/disc/arqsist/library/dao/BookDao.java`,
-  `src/main/java/cl/ucn/disc/arqsist/library/service/BookService.java`,
-  `src/main/java/cl/ucn/disc/arqsist/library/service/Page.java`,
-  `src/main/resources/public/app.js`,
-  `src/test/java/cl/ucn/disc/arqsist/library/BookPaginationTest.java`.
-- Documentación: `README.md`, `docs/benchmark-stage-4.md`, `docs/prompts-stage-4.md`,
-  `docs/memory/CURRENT.md`.
-- Exclusiones locales: `.idea/`, `jmeter.log`, `database.db` y `database-bench.db*` no se versionan.
+**Prompt de trabajo reconstruido**
 
-**Commits pequeños de implementación, evidencia e informe:**
+~~~text
+Elige una sola técnica tras revisar el baseline. Aplica paginación con orden por ID,
+LIMIT y OFFSET en SQLite. Cuenta el catálogo por separado. Devuelve items, page, size y
+total. Usa page=1 y size=20 por defecto. Acepta size entre 1 y 100 y devuelve HTTP 400
+ante parámetros inválidos. Adapta la interfaz a los primeros 100 libros y al total real.
+Cubre valores por defecto, orden, segunda página, resultado vacío y entradas inválidas
+con una prueba HTTP y SQLite en memoria. Ejecuta la suite completa con JDK 21.
+~~~
 
-| Commit | Propósito |
-|---|---|
-| `bf2d013` | Dataset de benchmark reproducible |
-| `409c43f` | Plan JMeter y orquestador de mediciones |
-| `6507983` | Evidencia baseline y diagnósticos c100 rechazados |
-| `43f27dd` | Paginación del endpoint de libros |
-| `05bb80e` | Conservación de corridas JMeter con errores medidos |
-| `fa8b661` | Evidencia after para las cuatro concurrencias |
-| `c99891a` | README, informe final y gráficas de benchmark |
+**Archivos** — BookController.java, BookDao.java, BookService.java, Page.java, app.js y
+BookPaginationTest.java. **Commit** — 43f27dd.
 
-Después de `c99891a`, el apéndice y `docs/memory/CURRENT.md` se guardaron en commits documentales pequeños e
-independientes tras la verificación final; sus hashes aparecen en el historial Git.
+### 1.4. Medir el cambio y publicar el informe
+
+**Prompt de trabajo reconstruido**
+
+~~~text
+Repite las mediciones con la paginación, la misma base y el heap de 512 MB.
+Usa la fila GET /books del dashboard para p50, p95, p99, throughput y error rate.
+Obtén bytes de las muestras exitosas. Evalúa el p95 mediano de c50 contra el umbral
+del 20% y el rango del baseline. Registra los rechazos de conexión de c100 y el
+agotamiento de memoria previo. Documenta el entorno, la comparación, las amenazas y
+las dos gráficas. Actualiza la fila REST y la sección Performance del README.
+Guarda el informe, la evidencia y la memoria del proyecto en commits pequeños y publica main.
+~~~
+
+**Archivos** — docs/bench/run-benchmark.ps1, docs/bench/after/, .gitignore, README.md,
+docs/benchmark-stage-4.md, docs/bench/throughput.png, docs/bench/p95-latency.png,
+docs/prompts-stage-4.md y docs/memory/CURRENT.md.
+**Commits** — 05bb80e, fa8b661, c99891a, 3f174c2, eb65da8 y ce8ed06.
+
+## 2. Auditar la entrega
+
+**Modelo registrado** — GPT-6 Luna
+
+**Mensaje literal del usuario**
+
+> Revisa el pdf que se adjunto para verificar si se cumple con todo lo que se pide
+
+La revisión contrastó la definición de terminado y la rúbrica con el repositorio. Identificó faltantes
+en c100, los dashboards, el formato del informe y la transcripción de prompts. La revisión se entregó
+en el chat y no modificó archivos.
+
+## 3. Repetir c100 y completar el registro
+
+**Modelo registrado** — GPT-6 Luna
+
+**Mensaje literal del usuario**
+
+> hagamos la c100 y ademas crea un registro de prompts para todo lo ya implementado, de la misma manera que esta en los stages anteriores, puedes basarte en la carpeta donde estan los prompts de las carpetas anteriores
+
+**Prompt de trabajo reconstruido**
+
+~~~text
+Repite c100 con el baseline y la aplicación paginada en revisiones separadas.
+Conserva la base benchmark, JDK 21, los 512 MB, las cuatro rutas y el arranque
+simultáneo de 100 usuarios. Ejecuta los calentamientos y tres mediciones por
+herramienta si el servidor permite completarlas. Aplica el criterio de 0% de
+errores del PDF. Conserva JTL, resúmenes y salidas AB como evidencia, e identifica
+cada ejecución inválida. Actualiza el informe y la memoria con el resultado observado.
+Usa los apéndices previos para registrar en orden cada mensaje literal disponible,
+las instrucciones técnicas reconstruidas y los archivos que cambiaron.
+~~~
+
+**Archivos** — docs/prompts-stage-4.md, docs/benchmark-stage-4.md, docs/memory/CURRENT.md y
+la evidencia del reintento en docs/bench/.
