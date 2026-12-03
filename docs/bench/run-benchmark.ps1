@@ -127,7 +127,7 @@ function Invoke-JMeterRun([int]$threads, [string]$label, [string]$destinationSte
         $summaries = [regex]::Matches($raw, 'summary =.*')
         $summary = if ($summaries.Count -gt 0) { $summaries[$summaries.Count - 1] } else { [regex]::Match('', 'summary =.*') }
         $errors = [regex]::Match($summary.Value, 'Err:\s*(\d+)\s+\(([\d.]+)%\)')
-        if ($exitCode -eq 0 -and $summary.Success -and $errors.Success) {
+        if ($exitCode -eq 0 -and $summary.Success -and $errors.Success -and [int]$errors.Groups[1].Value -eq 0) {
             if ($destinationStem) {
                 $jtlDestination = Join-Path $stageDir "$destinationStem.jtl"
                 $reportName = $destinationStem -replace '^results-', 'report-'
@@ -145,9 +145,9 @@ function Invoke-JMeterRun([int]$threads, [string]$label, [string]$destinationSte
             Write-Output "$label completed: $($summary.Value.Trim())"
             return
         }
-        Write-Output "$label failed: exit=$exitCode $($summary.Value.Trim())"
+        Write-Output "$label rejected: exit=$exitCode $($summary.Value.Trim()). Evidence: $attemptDir"
     }
-    throw "$label failed to produce a valid JMeter summary after three attempts."
+    throw "$label failed to produce a zero-error JMeter run after three attempts."
 }
 
 $daemons = Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'GradleDaemon' }
