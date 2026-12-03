@@ -1,0 +1,401 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796313374020,223,GET /books,200,OK,Library load 1-6,text,true,,463,164,100,100,http://localhost:7070/books,222,0,167
+1796313374014,232,GET /books,200,OK,Library load 1-96,text,true,,463,164,100,100,http://localhost:7070/books,232,0,176
+1796313374020,227,GET /books,200,OK,Library load 1-13,text,true,,463,164,100,100,http://localhost:7070/books,226,0,167
+1796313374022,232,GET /books,200,OK,Library load 1-63,text,true,,463,164,100,100,http://localhost:7070/books,232,0,167
+1796313374020,234,GET /books,200,OK,Library load 1-41,text,true,,463,164,100,100,http://localhost:7070/books,234,0,167
+1796313374014,244,GET /books,200,OK,Library load 1-17,text,true,,463,164,100,100,http://localhost:7070/books,244,0,175
+1796313374021,224,GET /books,200,OK,Library load 1-59,text,true,,463,164,100,100,http://localhost:7070/books,224,0,166
+1796313374014,230,GET /books,200,OK,Library load 1-57,text,true,,463,164,100,100,http://localhost:7070/books,226,0,172
+1796313374028,231,GET /books,200,OK,Library load 1-35,text,true,,463,164,100,100,http://localhost:7070/books,231,0,159
+1796313374021,222,GET /books,200,OK,Library load 1-80,text,true,,463,164,100,100,http://localhost:7070/books,222,0,169
+1796313374014,229,GET /books,200,OK,Library load 1-97,text,true,,463,164,100,100,http://localhost:7070/books,226,0,174
+1796313374021,222,GET /books,200,OK,Library load 1-83,text,true,,463,164,100,100,http://localhost:7070/books,219,0,167
+1796313374020,223,GET /books,200,OK,Library load 1-73,text,true,,463,164,100,100,http://localhost:7070/books,223,0,170
+1796313374019,242,GET /books,200,OK,Library load 1-50,text,true,,463,164,100,100,http://localhost:7070/books,242,0,169
+1796313374014,247,GET /books,200,OK,Library load 1-66,text,true,,463,164,100,100,http://localhost:7070/books,247,0,175
+1796313374028,234,GET /books,200,OK,Library load 1-22,text,true,,463,164,100,100,http://localhost:7070/books,234,0,160
+1796313374014,248,GET /books,200,OK,Library load 1-89,text,true,,463,164,100,100,http://localhost:7070/books,248,0,175
+1796313374020,242,GET /books,200,OK,Library load 1-51,text,true,,463,164,100,100,http://localhost:7070/books,242,0,168
+1796313374014,248,GET /books,200,OK,Library load 1-45,text,true,,463,164,100,100,http://localhost:7070/books,248,0,172
+1796313374014,249,GET /books,200,OK,Library load 1-52,text,true,,463,164,100,100,http://localhost:7070/books,248,0,174
+1796313374020,243,GET /books,200,OK,Library load 1-60,text,true,,463,164,100,100,http://localhost:7070/books,243,0,167
+1796313374014,250,GET /books,200,OK,Library load 1-100,text,true,,463,164,100,100,http://localhost:7070/books,250,0,172
+1796313374021,243,GET /books,200,OK,Library load 1-69,text,true,,463,164,100,100,http://localhost:7070/books,243,0,167
+1796313374022,243,GET /books,200,OK,Library load 1-86,text,true,,463,164,100,100,http://localhost:7070/books,243,0,164
+1796313374021,246,GET /books,200,OK,Library load 1-14,text,true,,463,164,100,100,http://localhost:7070/books,246,0,166
+1796313374022,249,GET /books,200,OK,Library load 1-7,text,true,,463,164,100,100,http://localhost:7070/books,248,0,166
+1796313374028,243,GET /books,200,OK,Library load 1-39,text,true,,463,164,100,100,http://localhost:7070/books,242,0,161
+1796313374028,243,GET /books,200,OK,Library load 1-88,text,true,,463,164,100,100,http://localhost:7070/books,242,0,161
+1796313374014,257,GET /books,200,OK,Library load 1-93,text,true,,463,164,100,100,http://localhost:7070/books,256,0,173
+1796313374028,244,GET /books,200,OK,Library load 1-94,text,true,,463,164,100,100,http://localhost:7070/books,243,0,162
+1796313374022,254,GET /books,200,OK,Library load 1-46,text,true,,463,164,100,100,http://localhost:7070/books,253,0,165
+1796313374261,48,GET /books/{id},200,OK,Library load 1-83,text,true,,216,167,100,100,http://localhost:7070/books/30,48,0,0
+1796313374260,50,GET /books/{id},200,OK,Library load 1-59,text,true,,217,168,100,100,http://localhost:7070/books/100,49,0,0
+1796313374263,46,GET /books/{id},200,OK,Library load 1-22,text,true,,216,167,100,100,http://localhost:7070/books/89,45,0,0
+1796313374261,48,GET /books/{id},200,OK,Library load 1-80,text,true,,216,167,100,100,http://localhost:7070/books/11,48,0,0
+1796313374264,45,GET /books/{id},200,OK,Library load 1-60,text,true,,216,167,100,100,http://localhost:7070/books/71,45,0,0
+1796313374264,46,GET /books/{id},200,OK,Library load 1-100,text,true,,216,167,100,100,http://localhost:7070/books/62,45,0,0
+1796313374252,58,GET /books/{id},200,OK,Library load 1-13,text,true,,216,167,100,100,http://localhost:7070/books/73,56,0,0
+1796313374260,50,GET /books/{id},200,OK,Library load 1-57,text,true,,216,167,100,100,http://localhost:7070/books/19,50,0,0
+1796313374260,50,GET /books/{id},200,OK,Library load 1-97,text,true,,216,167,100,100,http://localhost:7070/books/79,49,0,0
+1796313374265,46,GET /books/{id},200,OK,Library load 1-52,text,true,,216,167,100,100,http://localhost:7070/books/64,46,0,0
+1796313374274,36,GET /books/{id},200,OK,Library load 1-88,text,true,,216,167,100,100,http://localhost:7070/books/18,35,0,0
+1796313374272,40,GET /books/{id},200,OK,Library load 1-93,text,true,,213,166,100,100,http://localhost:7070/books/7,37,0,0
+1796313374265,44,GET /books/{id},200,OK,Library load 1-50,text,true,,216,167,100,100,http://localhost:7070/books/38,44,0,0
+1796313374272,38,GET /books/{id},200,OK,Library load 1-7,text,true,,216,167,100,100,http://localhost:7070/books/52,37,0,0
+1796313374256,58,GET /books/{id},200,OK,Library load 1-63,text,true,,216,167,100,100,http://localhost:7070/books/48,53,0,0
+1796313374267,47,GET /books/{id},200,OK,Library load 1-86,text,true,,216,167,100,100,http://localhost:7070/books/54,42,0,0
+1796313374269,46,GET /books/{id},200,OK,Library load 1-14,text,true,,216,167,100,100,http://localhost:7070/books/58,46,0,0
+1796313374260,57,GET /books/{id},200,OK,Library load 1-17,text,true,,216,167,100,100,http://localhost:7070/books/91,57,0,0
+1796313374260,57,GET /books/{id},200,OK,Library load 1-35,text,true,,213,166,100,100,http://localhost:7070/books/5,57,0,0
+1796313374265,52,GET /books/{id},200,OK,Library load 1-69,text,true,,216,167,100,100,http://localhost:7070/books/21,52,0,0
+1796313374022,299,GET /books,200,OK,Library load 1-15,text,true,,463,164,100,100,http://localhost:7070/books,299,0,165
+1796313374022,304,GET /books,200,OK,Library load 1-56,text,true,,463,164,100,100,http://localhost:7070/books,304,0,168
+1796313374021,307,GET /books,200,OK,Library load 1-43,text,true,,463,164,100,100,http://localhost:7070/books,307,0,167
+1796313374014,315,GET /books,200,OK,Library load 1-1,text,true,,463,164,100,100,http://localhost:7070/books,314,0,177
+1796313374020,310,GET /books,200,OK,Library load 1-19,text,true,,463,164,100,100,http://localhost:7070/books,310,0,169
+1796313374020,313,GET /books,200,OK,Library load 1-33,text,true,,463,164,100,100,http://localhost:7070/books,313,0,170
+1796313374028,306,GET /books,200,OK,Library load 1-78,text,true,,463,164,100,100,http://localhost:7070/books,306,0,160
+1796313374329,6,GET /books/{id},200,OK,Library load 1-43,text,true,,216,167,100,100,http://localhost:7070/books/78,6,0,0
+1796313374028,310,GET /books,200,OK,Library load 1-55,text,true,,463,164,100,100,http://localhost:7070/books,310,0,159
+1796313374252,88,GET /books/{id},200,OK,Library load 1-6,text,true,,216,167,100,100,http://localhost:7070/books/29,88,0,0
+1796313374265,75,GET /books/{id},200,OK,Library load 1-66,text,true,,216,167,100,100,http://localhost:7070/books/25,75,0,0
+1796313374264,76,GET /books/{id},200,OK,Library load 1-89,text,true,,216,167,100,100,http://localhost:7070/books/93,76,0,0
+1796313374255,85,GET /books/{id},200,OK,Library load 1-41,text,true,,216,167,100,100,http://localhost:7070/books/28,85,0,0
+1796313374277,63,GET /books/{id},200,OK,Library load 1-46,text,true,,216,167,100,100,http://localhost:7070/books/13,63,0,0
+1796313374274,67,GET /books/{id},200,OK,Library load 1-94,text,true,,216,167,100,100,http://localhost:7070/books/77,67,0,0
+1796313374263,80,GET /books/{id},200,OK,Library load 1-51,text,true,,216,167,100,100,http://localhost:7070/books/24,80,0,0
+1796313374262,81,GET /books/{id},200,OK,Library load 1-73,text,true,,216,167,100,100,http://localhost:7070/books/90,81,0,0
+1796313374272,71,GET /books/{id},200,OK,Library load 1-39,text,true,,216,167,100,100,http://localhost:7070/books/51,71,0,0
+1796313374028,316,GET /books,200,OK,Library load 1-47,text,true,,463,164,100,100,http://localhost:7070/books,316,0,159
+1796313374253,92,GET /books/{id},200,OK,Library load 1-96,text,true,,216,167,100,100,http://localhost:7070/books/85,92,0,0
+1796313374264,82,GET /books/{id},200,OK,Library load 1-45,text,true,,216,167,100,100,http://localhost:7070/books/16,82,0,0
+1796313374334,15,GET /books/{id},200,OK,Library load 1-33,text,true,,216,167,100,100,http://localhost:7070/books/35,15,0,0
+1796313374331,18,GET /books/{id},200,OK,Library load 1-19,text,true,,213,166,100,100,http://localhost:7070/books/2,18,0,0
+1796313374014,337,GET /books,200,OK,Library load 1-34,text,true,,463,164,100,100,http://localhost:7070/books,337,0,176
+1796313374028,327,GET /books,200,OK,Library load 1-90,text,true,,463,164,100,100,http://localhost:7070/books,327,0,161
+1796313374028,327,GET /books,200,OK,Library load 1-72,text,true,,463,164,100,100,http://localhost:7070/books,326,0,162
+1796313374322,35,GET /books/{id},200,OK,Library load 1-15,text,true,,216,167,100,100,http://localhost:7070/books/46,35,0,0
+1796313374020,338,GET /books,200,OK,Library load 1-84,text,true,,463,164,100,100,http://localhost:7070/books,337,0,169
+1796313374021,339,GET /books,200,OK,Library load 1-61,text,true,,463,164,100,100,http://localhost:7070/books,339,0,169
+1796313374021,339,GET /books,200,OK,Library load 1-71,text,true,,463,164,100,100,http://localhost:7070/books,339,0,168
+1796313374328,32,GET /books/{id},200,OK,Library load 1-56,text,true,,216,167,100,100,http://localhost:7070/books/45,31,0,0
+1796313374361,5,GET /books/{id},200,OK,Library load 1-71,text,true,,213,166,100,100,http://localhost:7070/books/4,4,0,0
+1796313374361,5,GET /books/{id},200,OK,Library load 1-61,text,true,,216,167,100,100,http://localhost:7070/books/81,4,0,0
+1796313374014,354,GET /books,200,OK,Library load 1-82,text,true,,463,164,100,100,http://localhost:7070/books,354,0,173
+1796313374014,354,GET /books,200,OK,Library load 1-3,text,true,,463,164,100,100,http://localhost:7070/books,354,0,175
+1796313374330,38,GET /books/{id},200,OK,Library load 1-1,text,true,,216,167,100,100,http://localhost:7070/books/72,38,0,0
+1796313374022,348,GET /books,200,OK,Library load 1-31,text,true,,463,164,100,100,http://localhost:7070/books,348,0,165
+1796313374356,14,GET /books/{id},200,OK,Library load 1-90,text,true,,216,167,100,100,http://localhost:7070/books/31,13,0,0
+1796313374356,15,GET /books/{id},200,OK,Library load 1-72,text,true,,216,167,100,100,http://localhost:7070/books/61,15,0,0
+1796313374014,359,GET /books,200,OK,Library load 1-27,text,true,,463,164,100,100,http://localhost:7070/books,359,0,176
+1796313374014,361,GET /books,200,OK,Library load 1-98,text,true,,463,164,100,100,http://localhost:7070/books,361,0,175
+1796313374352,23,GET /books/{id},200,OK,Library load 1-34,text,true,,216,167,100,100,http://localhost:7070/books/10,23,0,0
+1796313374022,356,GET /books,200,OK,Library load 1-4,text,true,,463,164,100,100,http://localhost:7070/books,355,0,163
+1796313374020,358,GET /books,200,OK,Library load 1-92,text,true,,463,164,100,100,http://localhost:7070/books,357,0,168
+1796313374369,8,GET /books/{id},200,OK,Library load 1-82,text,true,,216,167,100,100,http://localhost:7070/books/99,8,0,0
+1796313374028,353,GET /books,200,OK,Library load 1-25,text,true,,463,164,100,100,http://localhost:7070/books,352,0,161
+1796313374028,353,GET /books,200,OK,Library load 1-11,text,true,,463,164,100,100,http://localhost:7070/books,353,0,161
+1796313374014,368,GET /books,200,OK,Library load 1-42,text,true,,463,164,100,100,http://localhost:7070/books,368,0,175
+1796313374336,47,GET /books/{id},200,OK,Library load 1-78,text,true,,216,167,100,100,http://localhost:7070/books/41,46,0,0
+1796313374340,44,GET /books/{id},200,OK,Library load 1-55,text,true,,216,167,100,100,http://localhost:7070/books/40,44,0,0
+1796313374382,4,GET /books/{id},200,OK,Library load 1-25,text,true,,216,167,100,100,http://localhost:7070/books/43,4,0,0
+1796313374014,373,GET /books,200,OK,Library load 1-68,text,true,,463,164,100,100,http://localhost:7070/books,373,0,174
+1796313374020,367,GET /books,200,OK,Library load 1-65,text,true,,463,164,100,100,http://localhost:7070/books,367,0,168
+1796313374359,31,GET /books/{id},200,OK,Library load 1-84,text,true,,216,167,100,100,http://localhost:7070/books/55,31,0,0
+1796313374014,377,GET /books,200,OK,Library load 1-81,text,true,,463,164,100,100,http://localhost:7070/books,377,0,172
+1796313374014,379,GET /books,200,OK,Library load 1-30,text,true,,463,164,100,100,http://localhost:7070/books,379,0,174
+1796313374028,367,GET /books,200,OK,Library load 1-18,text,true,,463,164,100,100,http://localhost:7070/books,367,0,162
+1796313374021,374,GET /books,200,OK,Library load 1-28,text,true,,463,164,100,100,http://localhost:7070/books,374,0,166
+1796313374371,25,GET /books/{id},200,OK,Library load 1-31,text,true,,216,167,100,100,http://localhost:7070/books/97,25,0,0
+1796313374375,22,GET /books/{id},200,OK,Library load 1-27,text,true,,216,167,100,100,http://localhost:7070/books/20,22,0,0
+1796313374369,28,GET /books/{id},200,OK,Library load 1-3,text,true,,216,167,100,100,http://localhost:7070/books/22,28,0,0
+1796313374021,376,GET /books,200,OK,Library load 1-44,text,true,,463,164,100,100,http://localhost:7070/books,376,0,165
+1796313374014,385,GET /books,200,OK,Library load 1-75,text,true,,463,164,100,100,http://localhost:7070/books,384,0,171
+1796313374014,386,GET /books,200,OK,Library load 1-12,text,true,,463,164,100,100,http://localhost:7070/books,386,0,174
+1796313374396,5,GET /books/{id},200,OK,Library load 1-18,text,true,,216,167,100,100,http://localhost:7070/books/96,5,0,0
+1796313374398,4,GET /books/{id},200,OK,Library load 1-44,text,true,,216,167,100,100,http://localhost:7070/books/95,4,0,0
+1796313374376,26,GET /books/{id},200,OK,Library load 1-98,text,true,,216,167,100,100,http://localhost:7070/books/70,26,0,0
+1796313374345,58,GET /books/{id},200,OK,Library load 1-47,text,true,,216,167,100,100,http://localhost:7070/books/47,58,0,0
+1796313374021,383,GET /books,200,OK,Library load 1-77,text,true,,463,164,100,100,http://localhost:7070/books,382,0,168
+1796313374400,5,GET /books/{id},200,OK,Library load 1-75,text,true,,213,166,100,100,http://localhost:7070/books/3,5,0,0
+1796313374383,25,GET /books/{id},200,OK,Library load 1-42,text,true,,216,167,100,100,http://localhost:7070/books/80,24,0,0
+1796313374379,30,GET /books/{id},200,OK,Library load 1-4,text,true,,216,167,100,100,http://localhost:7070/books/68,30,0,0
+1796313374379,30,GET /books/{id},200,OK,Library load 1-92,text,true,,216,167,100,100,http://localhost:7070/books/32,30,0,0
+1796313374396,14,GET /books/{id},200,OK,Library load 1-28,text,true,,216,167,100,100,http://localhost:7070/books/33,13,0,0
+1796313374014,399,GET /books,200,OK,Library load 1-67,text,true,,463,164,100,100,http://localhost:7070/books,398,0,176
+1796313374028,385,GET /books,200,OK,Library load 1-9,text,true,,463,164,100,100,http://localhost:7070/books,384,0,162
+1796313374392,21,GET /books/{id},200,OK,Library load 1-81,text,true,,216,167,100,100,http://localhost:7070/books/37,21,0,0
+1796313374014,400,GET /books,200,OK,Library load 1-76,text,true,,463,164,100,100,http://localhost:7070/books,399,0,174
+1796313374388,27,GET /books/{id},200,OK,Library load 1-68,text,true,,216,167,100,100,http://localhost:7070/books/57,27,0,0
+1796313374388,28,GET /books/{id},200,OK,Library load 1-65,text,true,,216,167,100,100,http://localhost:7070/books/12,28,0,0
+1796313374403,16,GET /books/{id},200,OK,Library load 1-12,text,true,,216,167,100,100,http://localhost:7070/books/82,16,0,0
+1796313374405,15,GET /books/{id},200,OK,Library load 1-77,text,true,,216,167,100,100,http://localhost:7070/books/50,15,0,0
+1796313374382,40,GET /books/{id},200,OK,Library load 1-11,text,true,,216,167,100,100,http://localhost:7070/books/75,40,0,0
+1796313374028,398,GET /books,200,OK,Library load 1-8,text,true,,463,164,100,100,http://localhost:7070/books,398,0,157
+1796313374014,414,GET /books,200,OK,Library load 1-99,text,true,,463,164,100,100,http://localhost:7070/books,413,0,171
+1796313374394,35,GET /books/{id},200,OK,Library load 1-30,text,true,,216,167,100,100,http://localhost:7070/books/63,35,0,0
+1796313374021,408,GET /books,200,OK,Library load 1-26,text,true,,463,164,100,100,http://localhost:7070/books,408,0,167
+1796313374014,417,GET /books,200,OK,Library load 1-58,text,true,,463,164,100,100,http://localhost:7070/books,417,0,171
+1796313374014,417,GET /books,200,OK,Library load 1-21,text,true,,463,164,100,100,http://localhost:7070/books,417,0,175
+1796313374428,5,GET /books/{id},200,OK,Library load 1-99,text,true,,216,167,100,100,http://localhost:7070/books/59,5,0,0
+1796313374430,5,GET /books/{id},200,OK,Library load 1-26,text,true,,213,166,100,100,http://localhost:7070/books/1,5,0,0
+1796313374014,421,GET /books,200,OK,Library load 1-49,text,true,,463,164,100,100,http://localhost:7070/books,421,0,174
+1796313374022,413,GET /books,200,OK,Library load 1-32,text,true,,463,164,100,100,http://localhost:7070/books,413,0,167
+1796313374432,5,GET /books/{id},200,OK,Library load 1-21,text,true,,216,167,100,100,http://localhost:7070/books/88,5,0,0
+1796313374415,24,GET /books/{id},200,OK,Library load 1-76,text,true,,213,166,100,100,http://localhost:7070/books/6,24,0,0
+1796313374436,4,GET /books/{id},200,OK,Library load 1-32,text,true,,216,167,100,100,http://localhost:7070/books/36,4,0,0
+1796313374414,29,GET /books/{id},200,OK,Library load 1-67,text,true,,216,167,100,100,http://localhost:7070/books/34,29,0,0
+1796313374414,30,GET /books/{id},200,OK,Library load 1-9,text,true,,216,167,100,100,http://localhost:7070/books/74,30,0,0
+1796313374022,424,GET /books,200,OK,Library load 1-24,text,true,,463,164,100,100,http://localhost:7070/books,423,0,166
+1796313374014,433,GET /books,200,OK,Library load 1-87,text,true,,463,164,100,100,http://localhost:7070/books,432,0,176
+1796313374014,433,GET /books,200,OK,Library load 1-5,text,true,,463,164,100,100,http://localhost:7070/books,433,0,174
+1796313374014,433,GET /books,200,OK,Library load 1-37,text,true,,463,164,100,100,http://localhost:7070/books,433,0,173
+1796313374022,425,GET /books,200,OK,Library load 1-64,text,true,,463,164,100,100,http://localhost:7070/books,425,0,166
+1796313374014,436,GET /books,200,OK,Library load 1-40,text,true,,463,164,100,100,http://localhost:7070/books,436,0,171
+1796313374014,436,GET /books,200,OK,Library load 1-48,text,true,,463,164,100,100,http://localhost:7070/books,436,0,176
+1796313374014,436,GET /books,200,OK,Library load 1-79,text,true,,463,164,100,100,http://localhost:7070/books,436,0,177
+1796313374022,430,GET /books,200,OK,Library load 1-70,text,true,,463,164,100,100,http://localhost:7070/books,429,0,166
+1796313374448,5,GET /books/{id},200,OK,Library load 1-5,text,true,,216,167,100,100,http://localhost:7070/books/15,5,0,0
+1796313374427,26,GET /books/{id},200,OK,Library load 1-8,text,true,,216,167,100,100,http://localhost:7070/books/65,26,0,0
+1796313374451,4,GET /books/{id},200,OK,Library load 1-40,text,true,,216,167,100,100,http://localhost:7070/books/84,4,0,0
+1796313374432,24,GET /books/{id},200,OK,Library load 1-58,text,true,,216,167,100,100,http://localhost:7070/books/27,24,0,0
+1796313374454,4,GET /books/{id},200,OK,Library load 1-70,text,true,,213,166,100,100,http://localhost:7070/books/8,4,0,0
+1796313374028,430,GET /books,200,OK,Library load 1-38,text,true,,463,164,100,100,http://localhost:7070/books,430,0,157
+1796313374014,449,GET /books,200,OK,Library load 1-53,text,true,,463,164,100,100,http://localhost:7070/books,449,0,171
+1796313374448,16,GET /books/{id},200,OK,Library load 1-87,text,true,,216,167,100,100,http://localhost:7070/books/98,16,0,0
+1796313374014,451,GET /books,200,OK,Library load 1-36,text,true,,463,164,100,100,http://localhost:7070/books,451,0,172
+1796313374021,446,GET /books,200,OK,Library load 1-2,text,true,,463,164,100,100,http://localhost:7070/books,446,0,168
+1796313374447,20,GET /books/{id},200,OK,Library load 1-24,text,true,,216,167,100,100,http://localhost:7070/books/26,20,0,0
+1796313374452,16,GET /books/{id},200,OK,Library load 1-79,text,true,,216,167,100,100,http://localhost:7070/books/17,16,0,0
+1796313374028,442,GET /books,200,OK,Library load 1-95,text,true,,463,164,100,100,http://localhost:7070/books,442,0,162
+1796313374436,35,GET /books/{id},200,OK,Library load 1-49,text,true,,216,167,100,100,http://localhost:7070/books/53,35,0,0
+1796313374467,7,GET /books/{id},200,OK,Library load 1-36,text,true,,216,167,100,100,http://localhost:7070/books/83,7,0,0
+1796313374449,27,GET /books/{id},200,OK,Library load 1-64,text,true,,213,166,100,100,http://localhost:7070/books/9,27,0,0
+1796313374451,25,GET /books/{id},200,OK,Library load 1-48,text,true,,216,167,100,100,http://localhost:7070/books/87,25,0,0
+1796313374448,29,GET /books/{id},200,OK,Library load 1-37,text,true,,216,167,100,100,http://localhost:7070/books/69,28,0,0
+1796313374028,452,GET /books,200,OK,Library load 1-85,text,true,,463,164,100,100,http://localhost:7070/books,452,0,157
+1796313374464,19,GET /books/{id},200,OK,Library load 1-53,text,true,,216,167,100,100,http://localhost:7070/books/67,19,0,0
+1796313374471,13,GET /books/{id},200,OK,Library load 1-95,text,true,,216,167,100,100,http://localhost:7070/books/42,13,0,0
+1796313374020,464,GET /books,200,OK,Library load 1-29,text,true,,463,164,100,100,http://localhost:7070/books,464,0,166
+1796313374459,26,GET /books/{id},200,OK,Library load 1-38,text,true,,216,167,100,100,http://localhost:7070/books/44,26,0,0
+1796313374486,3,GET /books/{id},200,OK,Library load 1-29,text,true,,216,167,100,100,http://localhost:7070/books/66,3,0,0
+1796313374022,468,GET /books,200,OK,Library load 1-16,text,true,,463,164,100,100,http://localhost:7070/books,468,0,166
+1796313374022,471,GET /books,200,OK,Library load 1-62,text,true,,463,164,100,100,http://localhost:7070/books,471,0,167
+1796313374022,475,GET /books,200,OK,Library load 1-54,text,true,,463,164,100,100,http://localhost:7070/books,475,0,167
+1796313374014,483,GET /books,200,OK,Library load 1-91,text,true,,463,164,100,100,http://localhost:7070/books,483,0,174
+1796313374014,484,GET /books,200,OK,Library load 1-20,text,true,,463,164,100,100,http://localhost:7070/books,484,0,173
+1796313374494,4,GET /books/{id},200,OK,Library load 1-62,text,true,,216,167,100,100,http://localhost:7070/books/94,4,0,0
+1796313374491,10,GET /books/{id},200,OK,Library load 1-16,text,true,,216,167,100,100,http://localhost:7070/books/39,10,0,0
+1796313374468,34,GET /books/{id},200,OK,Library load 1-2,text,true,,216,167,100,100,http://localhost:7070/books/60,34,0,0
+1796313374499,5,GET /books/{id},200,OK,Library load 1-20,text,true,,216,167,100,100,http://localhost:7070/books/23,5,0,0
+1796313374498,6,GET /books/{id},200,OK,Library load 1-54,text,true,,216,167,100,100,http://localhost:7070/books/49,6,0,0
+1796313374481,26,GET /books/{id},200,OK,Library load 1-85,text,true,,216,167,100,100,http://localhost:7070/books/14,26,0,0
+1796313374021,490,GET /books,200,OK,Library load 1-10,text,true,,463,164,100,100,http://localhost:7070/books,490,0,164
+1796313374498,16,GET /books/{id},200,OK,Library load 1-91,text,true,,216,167,100,100,http://localhost:7070/books/76,16,0,0
+1796313374512,13,GET /books/{id},200,OK,Library load 1-10,text,true,,216,167,100,100,http://localhost:7070/books/56,13,0,0
+1796313374021,508,GET /books,200,OK,Library load 1-74,text,true,,463,164,100,100,http://localhost:7070/books,508,0,167
+1796313374530,12,GET /books/{id},200,OK,Library load 1-74,text,true,,216,167,100,100,http://localhost:7070/books/86,12,0,0
+1796313374028,516,GET /books,200,OK,Library load 1-23,text,true,,463,164,100,100,http://localhost:7070/books,516,0,161
+1796313374545,9,GET /books/{id},200,OK,Library load 1-23,text,true,,216,167,100,100,http://localhost:7070/books/92,9,0,0
+1796313374358,975,GET /members,200,OK,Library load 1-15,text,true,,7986,166,100,100,http://localhost:7070/members,975,0,0
+1796313374336,1004,GET /members,200,OK,Library load 1-43,text,true,,7986,166,100,100,http://localhost:7070/members,1004,0,0
+1796313374386,965,GET /members,200,OK,Library load 1-55,text,true,,7986,166,100,100,http://localhost:7070/members,965,0,0
+1796313374367,989,GET /members,200,OK,Library load 1-61,text,true,,7986,166,100,100,http://localhost:7070/members,988,0,0
+1796313374397,961,GET /members,200,OK,Library load 1-31,text,true,,7986,166,100,100,http://localhost:7070/members,961,0,0
+1796313374398,965,GET /members,200,OK,Library load 1-27,text,true,,7986,166,100,100,http://localhost:7070/members,965,0,0
+1796313374318,1052,GET /members,200,OK,Library load 1-35,text,true,,7986,166,100,100,http://localhost:7070/members,1052,0,0
+1796313374406,970,GET /members,200,OK,Library load 1-75,text,true,,7986,166,100,100,http://localhost:7070/members,970,0,0
+1796313374311,1069,GET /members,200,OK,Library load 1-83,text,true,,7986,166,100,100,http://localhost:7070/members,1068,0,0
+1796313374454,934,GET /members,200,OK,Library load 1-8,text,true,,7986,166,100,100,http://localhost:7070/members,934,0,0
+1796313374318,1095,GET /members,200,OK,Library load 1-17,text,true,,7986,166,100,100,http://localhost:7070/members,1094,0,0
+1796313374410,1011,GET /members,200,OK,Library load 1-4,text,true,,7986,166,100,100,http://localhost:7070/members,1011,0,0
+1796313374367,1063,GET /members,200,OK,Library load 1-71,text,true,,7986,166,100,100,http://localhost:7070/members,1062,0,0
+1796313374361,1084,GET /members,200,OK,Library load 1-56,text,true,,7986,166,100,100,http://localhost:7070/members,1084,0,0
+1796313374311,1142,GET /members,200,OK,Library load 1-22,text,true,,7986,166,100,100,http://localhost:7070/members,1141,0,0
+1796313374454,1001,GET /members,200,OK,Library load 1-5,text,true,,7986,166,100,100,http://localhost:7070/members,1000,0,0
+1796313374346,1112,GET /members,200,OK,Library load 1-96,text,true,,7986,166,100,100,http://localhost:7070/members,1112,0,0
+1796313374379,1080,GET /members,200,OK,Library load 1-82,text,true,,7986,166,100,100,http://localhost:7070/members,1079,0,0
+1796313374369,1096,GET /members,200,OK,Library load 1-1,text,true,,7986,166,100,100,http://localhost:7070/members,1095,0,0
+1796313374351,1114,GET /members,200,OK,Library load 1-33,text,true,,7986,166,100,100,http://localhost:7070/members,1114,0,0
+1796313374436,1032,GET /members,200,OK,Library load 1-26,text,true,,7986,166,100,100,http://localhost:7070/members,1032,0,0
+1796313374314,1155,GET /members,200,OK,Library load 1-88,text,true,,7986,166,100,100,http://localhost:7070/members,1155,0,0
+1796313374414,1056,GET /members,200,OK,Library load 1-81,text,true,,7986,166,100,100,http://localhost:7070/members,1056,0,0
+1796313374341,1135,GET /members,200,OK,Library load 1-66,text,true,,7986,166,100,100,http://localhost:7070/members,1134,0,0
+1796313374314,1173,GET /members,200,OK,Library load 1-93,text,true,,7986,166,100,100,http://localhost:7070/members,1172,0,0
+1796313374444,1047,GET /members,200,OK,Library load 1-67,text,true,,7986,166,100,100,http://localhost:7070/members,1046,0,0
+1796313374402,1091,GET /members,200,OK,Library load 1-98,text,true,,7986,166,100,100,http://localhost:7070/members,1091,0,0
+1796313374469,1026,GET /members,200,OK,Library load 1-79,text,true,,7986,166,100,100,http://localhost:7070/members,1025,0,0
+1796313374417,1078,GET /members,200,OK,Library load 1-65,text,true,,7986,166,100,100,http://localhost:7070/members,1077,0,0
+1796313374459,1044,GET /members,200,OK,Library load 1-70,text,true,,7986,166,100,100,http://localhost:7070/members,1044,0,0
+1796313374314,1190,GET /members,200,OK,Library load 1-50,text,true,,7986,166,100,100,http://localhost:7070/members,1190,0,0
+1796313374347,1160,GET /members,200,OK,Library load 1-45,text,true,,7986,166,100,100,http://localhost:7070/members,1160,0,0
+1796313374421,1086,GET /members,200,OK,Library load 1-77,text,true,,7986,166,100,100,http://localhost:7070/members,1086,0,0
+1796313374416,1096,GET /members,200,OK,Library load 1-68,text,true,,7986,166,100,100,http://localhost:7070/members,1096,0,0
+1796313374434,1082,GET /members,200,OK,Library load 1-99,text,true,,7986,166,100,100,http://localhost:7070/members,1082,0,0
+1796313374376,1144,GET /members,200,OK,Library load 1-34,text,true,,7986,166,100,100,http://localhost:7070/members,1144,0,0
+1796313374526,994,GET /members,200,OK,Library load 1-10,text,true,,7986,166,100,100,http://localhost:7070/members,994,0,0
+1796313374318,1210,GET /members,200,OK,Library load 1-14,text,true,,7986,166,100,100,http://localhost:7070/members,1209,0,0
+1796313374351,1178,GET /members,200,OK,Library load 1-19,text,true,,7986,166,100,100,http://localhost:7070/members,1178,0,0
+1796313374423,1107,GET /members,200,OK,Library load 1-11,text,true,,7986,166,100,100,http://localhost:7070/members,1107,0,0
+1796313374458,1076,GET /members,200,OK,Library load 1-58,text,true,,7986,166,100,100,http://localhost:7070/members,1076,0,0
+1796313374478,1064,GET /members,200,OK,Library load 1-48,text,true,,7986,166,100,100,http://localhost:7070/members,1064,0,0
+1796313374472,1072,GET /members,200,OK,Library load 1-49,text,true,,7986,166,100,100,http://localhost:7070/members,1072,0,0
+1796313374311,1234,GET /members,200,OK,Library load 1-97,text,true,,7986,166,100,100,http://localhost:7070/members,1234,0,0
+1796313374506,1048,GET /members,200,OK,Library load 1-20,text,true,,7986,166,100,100,http://localhost:7070/members,1048,0,0
+1796313374438,1120,GET /members,200,OK,Library load 1-21,text,true,,7986,166,100,100,http://localhost:7070/members,1119,0,0
+1796313374388,1172,GET /members,200,OK,Library load 1-25,text,true,,7986,166,100,100,http://localhost:7070/members,1172,0,0
+1796313374317,1243,GET /members,200,OK,Library load 1-7,text,true,,7986,166,100,100,http://localhost:7070/members,1243,0,0
+1796313374344,1223,GET /members,200,OK,Library load 1-46,text,true,,7986,166,100,100,http://localhost:7070/members,1223,0,0
+1796313374465,1106,GET /members,200,OK,Library load 1-87,text,true,,7986,166,100,100,http://localhost:7070/members,1106,0,0
+1796313374385,1191,GET /members,200,OK,Library load 1-78,text,true,,7986,166,100,100,http://localhost:7070/members,1190,0,0
+1796313374421,1160,GET /members,200,OK,Library load 1-12,text,true,,7986,166,100,100,http://localhost:7070/members,1160,0,0
+1796313374430,1153,GET /members,200,OK,Library load 1-30,text,true,,7986,166,100,100,http://localhost:7070/members,1152,0,0
+1796313374477,1107,GET /members,200,OK,Library load 1-64,text,true,,7986,166,100,100,http://localhost:7070/members,1107,0,0
+1796313374342,1250,GET /members,200,OK,Library load 1-94,text,true,,7986,166,100,100,http://localhost:7070/members,1250,0,0
+1796313374311,1282,GET /members,200,OK,Library load 1-59,text,true,,7986,166,100,100,http://localhost:7070/members,1282,0,0
+1796313374318,1288,GET /members,200,OK,Library load 1-69,text,true,,7986,166,100,100,http://localhost:7070/members,1288,0,0
+1796313374345,1267,GET /members,200,OK,Library load 1-39,text,true,,7986,166,100,100,http://localhost:7070/members,1266,0,0
+1796313374341,1272,GET /members,200,OK,Library load 1-41,text,true,,7986,166,100,100,http://localhost:7070/members,1271,0,0
+1796313374468,1157,GET /members,200,OK,Library load 1-24,text,true,,7986,166,100,100,http://localhost:7070/members,1156,0,0
+1796313374311,1322,GET /members,200,OK,Library load 1-80,text,true,,7986,166,100,100,http://localhost:7070/members,1322,0,0
+1796313374317,1320,GET /members,200,OK,Library load 1-63,text,true,,7986,166,100,100,http://localhost:7070/members,1320,0,0
+1796313374557,1087,GET /members,200,OK,Library load 1-23,text,true,,7986,166,100,100,http://localhost:7070/members,1087,0,0
+1796313374441,1203,GET /members,200,OK,Library load 1-32,text,true,,7986,166,100,100,http://localhost:7070/members,1203,0,0
+1796313374446,1203,GET /members,200,OK,Library load 1-9,text,true,,7986,166,100,100,http://localhost:7070/members,1203,0,0
+1796313374503,1169,GET /members,200,OK,Library load 1-2,text,true,,7986,166,100,100,http://localhost:7070/members,1169,0,0
+1796313374312,1369,GET /members,200,OK,Library load 1-13,text,true,,7986,166,100,100,http://localhost:7070/members,1369,0,0
+1796313374404,1279,GET /members,200,OK,Library load 1-47,text,true,,7986,166,100,100,http://localhost:7070/members,1278,0,0
+1796313374490,1195,GET /members,200,OK,Library load 1-29,text,true,,7986,166,100,100,http://localhost:7070/members,1195,0,0
+1796313374344,1348,GET /members,200,OK,Library load 1-51,text,true,,7986,166,100,100,http://localhost:7070/members,1348,0,0
+1796313374499,1194,GET /members,200,OK,Library load 1-62,text,true,,7986,166,100,100,http://localhost:7070/members,1194,0,0
+1796313374311,1383,GET /members,200,OK,Library load 1-60,text,true,,7986,166,100,100,http://localhost:7070/members,1382,0,0
+1796313374408,1290,GET /members,200,OK,Library load 1-42,text,true,,7986,166,100,100,http://localhost:7070/members,1289,0,0
+1796313374440,1278,GET /members,200,OK,Library load 1-76,text,true,,7986,166,100,100,http://localhost:7070/members,1277,0,0
+1796313374312,1406,GET /members,200,OK,Library load 1-57,text,true,,7986,166,100,100,http://localhost:7070/members,1406,0,0
+1796313374402,1328,GET /members,200,OK,Library load 1-44,text,true,,7986,166,100,100,http://localhost:7070/members,1327,0,0
+1796313374344,1412,GET /members,200,OK,Library load 1-73,text,true,,7986,166,100,100,http://localhost:7070/members,1412,0,0
+1796313374391,1371,GET /members,200,OK,Library load 1-84,text,true,,7986,166,100,100,http://localhost:7070/members,1371,0,0
+1796313374371,1416,GET /members,200,OK,Library load 1-90,text,true,,7986,166,100,100,http://localhost:7070/members,1416,0,0
+1796313374402,1404,GET /members,200,OK,Library load 1-18,text,true,,7986,166,100,100,http://localhost:7070/members,1404,0,0
+1796313374477,1336,GET /members,200,OK,Library load 1-37,text,true,,7986,166,100,100,http://localhost:7070/members,1335,0,0
+1796313374484,1355,GET /members,200,OK,Library load 1-53,text,true,,7986,166,100,100,http://localhost:7070/members,1355,0,0
+1796313374315,1524,GET /members,200,OK,Library load 1-86,text,true,,7986,166,100,100,http://localhost:7070/members,1524,0,0
+1796313374398,1453,GET /members,200,OK,Library load 1-3,text,true,,7986,166,100,100,http://localhost:7070/members,1453,0,0
+1796313374341,1524,GET /members,200,OK,Library load 1-6,text,true,,7986,166,100,100,http://localhost:7070/members,1524,0,0
+1796313374311,1554,GET /members,200,OK,Library load 1-100,text,true,,7986,166,100,100,http://localhost:7070/members,1554,0,0
+1796313374410,1463,GET /members,200,OK,Library load 1-28,text,true,,7986,166,100,100,http://localhost:7070/members,1463,0,0
+1796313374485,1397,GET /members,200,OK,Library load 1-95,text,true,,7986,166,100,100,http://localhost:7070/members,1396,0,0
+1796313374486,1408,GET /members,200,OK,Library load 1-38,text,true,,7986,166,100,100,http://localhost:7070/members,1408,0,0
+1796313374506,1410,GET /members,200,OK,Library load 1-54,text,true,,7986,166,100,100,http://localhost:7070/members,1410,0,0
+1796313374313,1623,GET /members,200,OK,Library load 1-52,text,true,,7986,166,100,100,http://localhost:7070/members,1622,0,0
+1796313374410,1530,GET /members,200,OK,Library load 1-92,text,true,,7986,166,100,100,http://localhost:7070/members,1530,0,0
+1796313374373,1567,GET /members,200,OK,Library load 1-72,text,true,,7986,166,100,100,http://localhost:7070/members,1567,0,0
+1796313374543,1424,GET /members,200,OK,Library load 1-74,text,true,,7986,166,100,100,http://localhost:7070/members,1424,0,0
+1796313374456,1517,GET /members,200,OK,Library load 1-40,text,true,,7986,166,100,100,http://localhost:7070/members,1517,0,0
+1796313374502,1472,GET /members,200,OK,Library load 1-16,text,true,,7986,166,100,100,http://localhost:7070/members,1472,0,0
+1796313374508,1505,GET /members,200,OK,Library load 1-85,text,true,,7986,166,100,100,http://localhost:7070/members,1505,0,0
+1796313374515,1545,GET /members,200,OK,Library load 1-91,text,true,,7986,166,100,100,http://localhost:7070/members,1545,0,0
+1796313374341,1783,GET /members,200,OK,Library load 1-89,text,true,,7986,166,100,100,http://localhost:7070/members,1782,0,0
+1796313374475,1718,GET /members,200,OK,Library load 1-36,text,true,,7986,166,100,100,http://localhost:7070/members,1718,0,0
+1796313375334,120008,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-15,text,false,,2711,0,100,100,http://localhost:7070/loans/overdue,0,0,0
+1796313375341,120016,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-43,text,false,,2711,0,99,99,http://localhost:7070/loans/overdue,0,0,0
+1796313375352,120005,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-55,text,false,,2711,0,99,99,http://localhost:7070/loans/overdue,0,0,0
+1796313375364,120008,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-27,text,false,,2711,0,97,97,http://localhost:7070/loans/overdue,0,0,0
+1796313375359,120013,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-31,text,false,,2711,0,97,97,http://localhost:7070/loans/overdue,0,0,0
+1796313375371,120002,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-35,text,false,,2711,0,97,97,http://localhost:7070/loans/overdue,0,0,0
+1796313375357,120016,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-61,text,false,,2711,0,97,97,http://localhost:7070/loans/overdue,0,0,0
+1796313375381,120007,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-83,text,false,,2711,0,93,93,http://localhost:7070/loans/overdue,0,0,0
+1796313375377,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-75,text,false,,2711,0,93,93,http://localhost:7070/loans/overdue,0,0,0
+1796313375389,120015,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-8,text,false,,2711,0,91,91,http://localhost:7070/loans/overdue,0,0,0
+1796313375413,120008,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-17,text,false,,2711,0,90,90,http://localhost:7070/loans/overdue,0,0,0
+1796313375430,120006,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-71,text,false,,2711,0,89,89,http://localhost:7070/loans/overdue,0,0,0
+1796313375422,120014,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-4,text,false,,2711,0,89,89,http://localhost:7070/loans/overdue,0,0,0
+1796313375446,120007,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-56,text,false,,2711,0,87,87,http://localhost:7070/loans/overdue,0,0,0
+1796313375459,120009,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-96,text,false,,2711,0,86,86,http://localhost:7070/loans/overdue,0,0,0
+1796313375465,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-1,text,false,,2711,0,86,86,http://localhost:7070/loans/overdue,0,0,0
+1796313375459,120009,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-82,text,false,,2711,0,86,86,http://localhost:7070/loans/overdue,0,0,0
+1796313375466,120002,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-33,text,false,,2711,0,86,86,http://localhost:7070/loans/overdue,0,0,0
+1796313375453,120015,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-22,text,false,,2711,0,86,86,http://localhost:7070/loans/overdue,0,0,0
+1796313375455,120013,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-5,text,false,,2711,0,86,86,http://localhost:7070/loans/overdue,0,0,0
+1796313375470,120013,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-88,text,false,,2711,0,80,80,http://localhost:7070/loans/overdue,0,0,0
+1796313375469,120014,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-26,text,false,,2711,0,80,80,http://localhost:7070/loans/overdue,0,0,0
+1796313375476,120007,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-66,text,false,,2711,0,80,80,http://localhost:7070/loans/overdue,0,0,0
+1796313375470,120014,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-81,text,false,,2711,0,80,80,http://localhost:7070/loans/overdue,0,0,0
+1796313375491,120008,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-67,text,false,,2711,0,76,76,http://localhost:7070/loans/overdue,0,0,0
+1796313375495,120004,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-65,text,false,,2711,0,76,76,http://localhost:7070/loans/overdue,0,0,0
+1796313375494,120005,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-98,text,false,,2711,0,76,76,http://localhost:7070/loans/overdue,0,0,0
+1796313375487,120012,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-93,text,false,,2711,0,76,76,http://localhost:7070/loans/overdue,0,0,0
+1796313375495,120004,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-79,text,false,,2711,0,76,76,http://localhost:7070/loans/overdue,0,0,0
+1796313375504,120012,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-70,text,false,,2711,0,71,71,http://localhost:7070/loans/overdue,0,0,0
+1796313375508,120008,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-77,text,false,,2711,0,71,71,http://localhost:7070/loans/overdue,0,0,0
+1796313375505,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-50,text,false,,2711,0,71,71,http://localhost:7070/loans/overdue,0,0,0
+1796313375508,120008,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-45,text,false,,2711,0,71,71,http://localhost:7070/loans/overdue,0,0,0
+1796313375513,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-68,text,false,,2711,0,71,71,http://localhost:7070/loans/overdue,0,0,0
+1796313375517,120014,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-99,text,false,,2711,0,66,66,http://localhost:7070/loans/overdue,0,0,0
+1796313375530,120001,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-19,text,false,,2711,0,66,66,http://localhost:7070/loans/overdue,0,0,0
+1796313375522,120010,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-10,text,false,,2711,0,66,66,http://localhost:7070/loans/overdue,0,0,0
+1796313375528,120004,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-14,text,false,,2711,0,66,66,http://localhost:7070/loans/overdue,0,0,0
+1796313375521,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-34,text,false,,2711,0,66,66,http://localhost:7070/loans/overdue,0,0,0
+1796313375535,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-58,text,false,,2711,0,61,61,http://localhost:7070/loans/overdue,0,0,0
+1796313375531,120016,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-11,text,false,,2711,0,61,61,http://localhost:7070/loans/overdue,0,0,0
+1796313375543,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-48,text,false,,2711,0,61,61,http://localhost:7070/loans/overdue,0,0,0
+1796313375545,120001,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-49,text,false,,2711,0,61,61,http://localhost:7070/loans/overdue,0,0,0
+1796313375558,120005,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-21,text,false,,2711,0,57,57,http://localhost:7070/loans/overdue,0,0,0
+1796313375546,120017,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-97,text,false,,2711,0,57,57,http://localhost:7070/loans/overdue,0,0,0
+1796313375561,120002,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-25,text,false,,2711,0,57,57,http://localhost:7070/loans/overdue,0,0,0
+1796313375561,120002,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-7,text,false,,2711,0,57,57,http://localhost:7070/loans/overdue,0,0,0
+1796313375555,120008,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-20,text,false,,2711,0,57,57,http://localhost:7070/loans/overdue,0,0,0
+1796313375572,120007,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-87,text,false,,2711,0,52,52,http://localhost:7070/loans/overdue,0,0,0
+1796313375568,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-46,text,false,,2711,0,52,52,http://localhost:7070/loans/overdue,0,0,0
+1796313375576,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-78,text,false,,2711,0,52,52,http://localhost:7070/loans/overdue,0,0,0
+1796313375593,120002,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-94,text,false,,2711,0,49,49,http://localhost:7070/loans/overdue,0,0,0
+1796313375585,120010,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-64,text,false,,2711,0,49,49,http://localhost:7070/loans/overdue,0,0,0
+1796313375584,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-30,text,false,,2711,0,49,49,http://localhost:7070/loans/overdue,0,0,0
+1796313375582,120013,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-12,text,false,,2711,0,49,49,http://localhost:7070/loans/overdue,0,0,0
+1796313375607,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-69,text,false,,2711,0,45,45,http://localhost:7070/loans/overdue,0,0,0
+1796313375594,120016,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-59,text,false,,2711,0,45,45,http://localhost:7070/loans/overdue,0,0,0
+1796313375613,120012,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-41,text,false,,2711,0,43,43,http://localhost:7070/loans/overdue,0,0,0
+1796313375613,120012,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-39,text,false,,2711,0,43,43,http://localhost:7070/loans/overdue,0,0,0
+1796313375625,120016,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-24,text,false,,2711,0,41,41,http://localhost:7070/loans/overdue,0,0,0
+1796313375634,120007,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-80,text,false,,2711,0,41,41,http://localhost:7070/loans/overdue,0,0,0
+1796313375638,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-63,text,false,,2711,0,41,41,http://localhost:7070/loans/overdue,0,0,0
+1796313375650,120007,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-9,text,false,,2711,0,38,38,http://localhost:7070/loans/overdue,0,0,0
+1796313375645,120012,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-23,text,false,,2711,0,38,38,http://localhost:7070/loans/overdue,0,0,0
+1796313375645,120012,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-32,text,false,,2711,0,38,38,http://localhost:7070/loans/overdue,0,0,0
+1796313375686,120002,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-29,text,false,,2711,0,35,35,http://localhost:7070/loans/overdue,0,0,0
+1796313375683,120005,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-47,text,false,,2711,0,35,35,http://localhost:7070/loans/overdue,0,0,0
+1796313375682,120006,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-13,text,false,,2711,0,35,35,http://localhost:7070/loans/overdue,0,0,0
+1796313375673,120015,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-2,text,false,,2711,0,35,35,http://localhost:7070/loans/overdue,0,0,0
+1796313375694,120010,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-62,text,false,,2711,0,31,31,http://localhost:7070/loans/overdue,0,0,0
+1796313375698,120006,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-42,text,false,,2711,0,31,31,http://localhost:7070/loans/overdue,0,0,0
+1796313375695,120009,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-60,text,false,,2711,0,31,31,http://localhost:7070/loans/overdue,0,0,0
+1796313375693,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-51,text,false,,2711,0,31,31,http://localhost:7070/loans/overdue,0,0,0
+1796313375718,120017,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-76,text,false,,2711,0,27,27,http://localhost:7070/loans/overdue,0,0,0
+1796313375730,120005,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-44,text,false,,2711,0,27,27,http://localhost:7070/loans/overdue,0,0,0
+1796313375719,120016,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-57,text,false,,2711,0,27,27,http://localhost:7070/loans/overdue,0,0,0
+1796313375757,120010,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-73,text,false,,2711,0,24,24,http://localhost:7070/loans/overdue,0,0,0
+1796313375763,120004,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-84,text,false,,2711,0,24,24,http://localhost:7070/loans/overdue,0,0,0
+1796313375788,120010,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-90,text,false,,2711,0,22,22,http://localhost:7070/loans/overdue,0,0,0
+1796313375807,120007,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-18,text,false,,2711,0,21,21,http://localhost:7070/loans/overdue,0,0,0
+1796313375813,120001,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-37,text,false,,2711,0,21,21,http://localhost:7070/loans/overdue,0,0,0
+1796313375840,120006,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-53,text,false,,2711,0,19,19,http://localhost:7070/loans/overdue,0,0,0
+1796313375840,120006,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-86,text,false,,2711,0,19,19,http://localhost:7070/loans/overdue,0,0,0
+1796313375852,120009,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-3,text,false,,2711,0,17,17,http://localhost:7070/loans/overdue,0,0,0
+1796313375866,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-100,text,false,,2711,0,16,16,http://localhost:7070/loans/overdue,0,0,0
+1796313375874,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-28,text,false,,2711,0,16,16,http://localhost:7070/loans/overdue,0,0,0
+1796313375866,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-6,text,false,,2711,0,16,16,http://localhost:7070/loans/overdue,0,0,0
+1796313375883,120010,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-95,text,false,,2711,0,13,13,http://localhost:7070/loans/overdue,0,0,0
+1796313375895,120013,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-38,text,false,,2711,0,12,12,http://localhost:7070/loans/overdue,0,0,0
+1796313375918,120006,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-54,text,false,,2711,0,11,11,http://localhost:7070/loans/overdue,0,0,0
+1796313375937,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-52,text,false,,2711,0,10,10,http://localhost:7070/loans/overdue,0,0,0
+1796313375941,120014,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-92,text,false,,2711,0,9,9,http://localhost:7070/loans/overdue,0,0,0
+1796313375941,120014,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-72,text,false,,2711,0,9,9,http://localhost:7070/loans/overdue,0,0,0
+1796313375968,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-74,text,false,,2711,0,7,7,http://localhost:7070/loans/overdue,0,0,0
+1796313375974,120012,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-40,text,false,,2711,0,6,6,http://localhost:7070/loans/overdue,0,0,0
+1796313375974,120012,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-16,text,false,,2711,0,6,6,http://localhost:7070/loans/overdue,0,0,0
+1796313376014,120004,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-85,text,false,,2711,0,4,4,http://localhost:7070/loans/overdue,0,0,0
+1796313376061,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-91,text,false,,2711,0,3,3,http://localhost:7070/loans/overdue,0,0,0
+1796313376124,120003,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-89,text,false,,2711,0,2,2,http://localhost:7070/loans/overdue,0,0,0
+1796313376194,120011,GET /loans/overdue,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Library load 1-36,text,false,,2711,0,1,1,http://localhost:7070/loans/overdue,0,0,0

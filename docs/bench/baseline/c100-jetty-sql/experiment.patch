@@ -1,0 +1,71 @@
+diff --git a/src/main/java/cl/ucn/disc/arqsist/library/App.java b/src/main/java/cl/ucn/disc/arqsist/library/App.java
+index 02a643e..954c3b6 100644
+--- a/src/main/java/cl/ucn/disc/arqsist/library/App.java
++++ b/src/main/java/cl/ucn/disc/arqsist/library/App.java
+@@ -85,6 +85,15 @@ public final class App {
+         ReservationController reservationController = new ReservationController(reservationService);
+ 
+         Javalin app = Javalin.create(config -> {
++            config.jetty.threadPool = new org.eclipse.jetty.util.thread.QueuedThreadPool(40);
++            config.jetty.addConnector((server, http) -> {
++                var connector = new org.eclipse.jetty.server.ServerConnector(
++                        server, 1, 4, new org.eclipse.jetty.server.HttpConnectionFactory(http));
++                connector.setPort(7070);
++                connector.setAcceptQueueSize(256);
++                connector.setIdleTimeout(120_000);
++                return connector;
++            });
+             config.jsonMapper(new JavalinJackson().updateMapper(mapper ->
+                     mapper.registerModule(new JavaTimeModule())
+                             .disable(SerializationFeature.WRITE_DATES_AS_TIMESTAMPS)));
+diff --git a/src/main/java/cl/ucn/disc/arqsist/library/dao/LoanDao.java b/src/main/java/cl/ucn/disc/arqsist/library/dao/LoanDao.java
+index 7494622..e7a179a 100644
+--- a/src/main/java/cl/ucn/disc/arqsist/library/dao/LoanDao.java
++++ b/src/main/java/cl/ucn/disc/arqsist/library/dao/LoanDao.java
+@@ -6,6 +6,10 @@ package cl.ucn.disc.arqsist.library.dao;
+ import cl.ucn.disc.arqsist.library.model.Loan;
+ import com.j256.ormlite.support.ConnectionSource;
+ 
++import java.sql.SQLException;
++import java.time.LocalDate;
++import java.util.List;
++
+ /**
+  * Data access object for {@link Loan} entities.
+  * <p>Inherits CRUD and transaction support from {@link BaseDao}.</p>
+@@ -20,4 +24,15 @@ public final class LoanDao extends BaseDao<Loan> {
+     public LoanDao(ConnectionSource connectionSource) {
+         super(connectionSource, Loan.class);
+     }
++
++    /** Retrieves open loans whose due date is earlier than the supplied date. */
++    public List<Loan> findOverdue(LocalDate today) {
++        try {
++            var query = dao.queryBuilder();
++            query.where().eq("returned", false).and().lt("dueDate", today);
++            return query.query();
++        } catch (SQLException e) {
++            throw new RuntimeException("Error listing overdue loans", e);
++        }
++    }
+ }
+diff --git a/src/main/java/cl/ucn/disc/arqsist/library/service/LoanService.java b/src/main/java/cl/ucn/disc/arqsist/library/service/LoanService.java
+index f66ea0f..eb19de6 100644
+--- a/src/main/java/cl/ucn/disc/arqsist/library/service/LoanService.java
++++ b/src/main/java/cl/ucn/disc/arqsist/library/service/LoanService.java
+@@ -99,9 +99,7 @@ public final class LoanService {
+      */
+     public List<Loan> overdueLoans() {
+         LocalDate today = LocalDate.now(clock);
+-        return withAccruedFees(loanDao.findAll()).stream()
+-                .filter(l -> !l.isReturned() && l.getDueDate().isBefore(today))
+-                .toList();
++        return withAccruedFees(loanDao.findOverdue(today));
+     }
+ 
+     /**
+@@ -173,3 +171,4 @@ public final class LoanService {
+         return ChronoUnit.DAYS.between(loan.getDueDate(), today) * LoanPolicy.FEE_PER_DAY;
+     }
+ }
++
