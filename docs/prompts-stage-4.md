@@ -18,6 +18,7 @@ técnicas reconstruidas a partir del PDF, el código, el informe y el historial 
 | 9 | gpt-6.2-sol | intenta realizarlo | [Serie completa con ajustes comunes](#6-repetir-la-serie-con-ajustes-compartidos) |
 | 10 | gpt-6.2-sol | ahora ya esta todo listo, los commits, prompts y cosas que se piden | Ninguno. Resumen en el chat. |
 | 11 | gpt-6.2-sol | entonces haz lo que pide la pauta | [Reconstrucción en JMeter y verificación del baseline](#7-reconstruir-el-plan-en-la-interfaz) |
+| 12 | gpt-6.2-sol | dejalo así, solo deja todo bien tal cual lo pide la rubrica pero en el repositorio | [Consolidar el informe y el estado de la rúbrica](#8-consolidar-la-entrega-en-el-repositorio) |
 
 ## 1. Continuar el Stage 4
 
@@ -199,3 +200,15 @@ el límite de memoria de la pauta.
 
 **Archivos** — docs/bench/library.jmx, docs/prompts-stage-4.md, docs/benchmark-stage-4.md,
 docs/informe-c100-stage-4.md, docs/memory/CURRENT.md y los registros de la nueva verificación.
+
+## 8. Consolidar la entrega en el repositorio
+
+**Modelo de ejecución** — gpt-6.2-sol
+
+**Mensaje literal del usuario**
+
+> dejalo así, solo deja todo bien tal cual lo pide la rubrica pero en el repositorio
+
+**Trabajo realizado** — Se contrastaron los archivos con la rúbrica y se corrigió el README para describir el resultado real de c100. Se actualizó el informe editable para destacar que el baseline original no pasó los calentamientos del plan guardado desde la GUI y que la comparación ajustada tuvo una regresión de p95. Se regeneró visualmente el PDF desde el informe y se guardó junto a su fuente Markdown en `docs/`. El apéndice se amplió con este mensaje literal.
+
+**Archivos** — README.md, docs/benchmark-stage-4.md, docs/informe-c100-stage-4.md, docs/informe-c100-stage-4.pdf, docs/prompts-stage-4.md y docs/memory/CURRENT.md.

@@ -81,3 +81,11 @@
   components. It was saved by JMeter 5.6.3.
 - The unmodified baseline at c100 rejected three warm-ups at 512 MB (8.25%, 15.75%, 9.25%). The complete
   zero-error c100 series remains available as a shared-configuration experiment.
+
+## Repository delivery status, 2026-12-03
+
+- The Stage 4 README and benchmark report now state that the unchanged baseline has no valid three-run c100 series. The latest GUI-plan recheck rejected its three warm-ups at 8.25%, 15.75%, and 9.25% global errors.
+- The c100 comparison with shared experimental server/SQL settings completed 12 measured runs with zero errors, but pagination increased p95 by 31.5%; it remains diagnostic and does not replace the Stage 3 baseline.
+- The instructor report is available in the repository as `docs/informe-c100-stage-4.md` and `docs/informe-c100-stage-4.pdf`. The PDF was regenerated from the editable source and visually checked.
+- The strict c100 rubric item remains incomplete; the report preserves the failed attempts and supporting evidence. This closeout changed documentation only; application code, JDK, and 512 MB heap settings were left as measured.
+- The latest user message and changed-file list are recorded as prompt 12 in `docs/prompts-stage-4.md`.
