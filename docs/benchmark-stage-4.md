@@ -211,9 +211,10 @@ primary comparison. See [baseline IPv4 evidence](bench/baseline/c100-ipv4-512m/)
 
 ## Follow-up diagnosis
 
-The [instructor review report](informe-c100-stage-4.md) separates the baseline heap failure, initial TCP
-connection refusals, and SQLite contention. It links the experimental patches, raw samples, and thread captures.
-Those experiments use the required 512 MB heap and do not replace the original acceptance measurements.
+The [instructor review report (PDF)](informe-c100-stage-4.pdf) and its [editable Markdown source](informe-c100-stage-4.md)
+separate the baseline heap failure, initial TCP connection refusals, and SQLite contention. They link the experimental
+patches, raw samples, and thread captures. Those experiments use the required 512 MB heap and do not replace the
+original acceptance measurements.
 
 ## c100 with shared experimental settings
 

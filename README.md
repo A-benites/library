@@ -207,15 +207,20 @@ defaults to `1`, `size` defaults to `20`, and `size` is limited to 1–100. For 
 curl "http://localhost:7070/books?page=2&size=50"
 ```
 
-The Stage 4 benchmark compares the unpaginated baseline with this pagination change. It records three ApacheBench and
-three JMeter runs at concurrency 1, 10, 50, and 100, with a fresh server per concurrency and one warm-up per tool.
-The run plan and command-line orchestrator are in `docs/bench/library.jmx` and `docs/bench/run-benchmark.ps1`; seed
-the dedicated benchmark database and CSV once with `.\gradlew.bat seedBench`. The benchmark database is separate
-from `database.db`.
+The Stage 4 plan covers concurrency 1, 10, 50, and 100. Three zero-error before/after JMeter measurements are
+available at c1, c10, and c50. The original baseline did not produce a valid c100 series: with the GUI-saved plan,
+all three 512 MB warm-ups failed, so the runner correctly started no measured runs. A separate c100 experiment
+completed 12 zero-error runs with common server and SQL adjustments, but its p95 became 31.5% worse after pagination;
+that experiment is documented separately and does not replace the original baseline.
+
+The plan and command-line orchestrator are in `docs/bench/library.jmx` and `docs/bench/run-benchmark.ps1`; seed the
+dedicated benchmark database and CSV once with `.\gradlew.bat seedBench`. The benchmark database is separate from
+`database.db`. JTL files and per-run JMeter statistics are retained under `docs/bench/baseline` and `docs/bench/after`.
 
 See [the Stage 4 benchmark report](docs/benchmark-stage-4.md) for the environment, results, charts, limitations, and
-reproduction commands. JTL files and per-run JMeter statistics are retained under `docs/bench/baseline` and
-`docs/bench/after`.
+reproduction commands. The [c100 instructor report (PDF)](docs/informe-c100-stage-4.pdf) and its
+[editable Markdown source](docs/informe-c100-stage-4.md) explain the failed original baseline and the diagnostic
+experiments.
 
 ## gRPC API
 

@@ -12,7 +12,7 @@ La pauta pide tres corridas medidas por nivel de concurrencia y descarta toda co
 |---|---|
 | Build y suite Gradle | Pasaron con Temurin 21. |
 | Métrica primaria c50 | El p95 mediano de `GET /books` bajó de 6.191,75 ms a 106 ms, una mejora de 98,29%. Las tres corridas de cada variante tuvieron 0% de errores. |
-| Benchmark c100 | El baseline original queda incompleto. Con una configuración común ajustada, las 12 corridas medidas tuvieron cero errores. |
+| Benchmark c100 | El baseline original queda incompleto. La comparación ajustada tuvo 12 corridas sin errores, pero el p95 empeoró 31,5% y no sustituye al baseline exigido. |
 
 ## Fallos reproducidos con 100 usuarios
 
@@ -65,15 +65,16 @@ el fallo. El timeout más amplio no dio una solución estable al catálogo compl
 
 ## Evaluación de los primeros ensayos
 
-La evidencia sostiene la mejora de paginación en la métrica primaria de c50. Para c100, se obtuvo
-una corrida exploratoria limpia con la versión paginada y dos ajustes de diagnóstico. La versión
-original que devuelve los 10.000 libros sigue sin aportar la serie de tres corridas válidas a
-512 MB. Por esa razón la entrega mantiene c100 como pendiente y conserva los fallos reproducibles.
+La evidencia sostiene la mejora de paginación en la métrica primaria de c50. El baseline original
+que devuelve los 10.000 libros sigue sin aportar la serie de tres corridas c100 válidas a 512 MB.
+La última comprobación con el plan guardado desde la interfaz tampoco pasó los calentamientos:
+JMeter registró 8,25%, 15,75% y 9,25% de errores globales, por lo que no empezó la serie medida.
+La entrega mantiene c100 como pendiente y conserva los fallos reproducibles.
 
-Si se permiten ajustes de infraestructura y del acceso a datos, el siguiente ensayo debería
-aplicar una configuración común a ambas variantes y repetir las tres mediciones en un entorno
-controlado. Para conservar el baseline exacto del Stage 3, la evidencia adjunta permite revisar
-c100 como límite observado de carga bajo las restricciones de la pauta.
+También se ejecutó una comparación c100 con configuración común en las dos variantes. Sus 12 corridas
+medidas terminaron sin errores, pero la paginación empeoró el p95 31,5% bajo esa carga mixta. Como
+ambas variantes incorporaron ajustes adicionales, esos datos son diagnósticos y no reemplazan el
+baseline original ni cambian el resultado primario de c50.
 
 ## Repetición con configuración común a 512 MB
 
