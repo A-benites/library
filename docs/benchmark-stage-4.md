@@ -46,8 +46,9 @@ used or modified by the benchmark.
   final plan to retain slow c100 samples. The valid baseline c1/c10/c50 p99 values were all below 8 seconds, so this
   timeout adjustment does not affect the primary c50 comparison.
 - JMeter generated a JTL and dashboard for every run. The repository retains each JTL, the per-run
-  `statistics.json`, and console output; ApacheBench text output is also retained. Dashboard HTML assets are generated
-  by the script but omitted from version control because they duplicate JMeter's bundled static resources.
+  `statistics.json`, and console output; ApacheBench text output is also retained. Complete HTML dashboards for the original measured runs are retained in the
+  [baseline](bench/baseline/jmeter-dashboards.zip) and [after](bench/after/jmeter-dashboards.zip) ZIPs.
+  Extract a ZIP and open a run's index.html.
 - Table values are medians across the three runs. The charts show the median with the min–max run range. Percentiles
   are JMeter's p50, p95, and p99; throughput is sampler requests per second; bytes are median successful-sample
   response bytes. Error rate is reported separately and is for `GET /books` unless explicitly labeled global.
@@ -82,6 +83,19 @@ changed before those attempts.
 The baseline c100 point is absent from both charts because it has no valid measurement. The after c100 point is
 annotated because its median `GET /books` error rate was nonzero.
 
+### Ranges across valid runs
+
+Each cell gives the minimum and maximum of the three measured runs. The table above gives their medians.
+
+| Stage | Concurrency | p50 (ms) | p95 (ms) | p99 (ms) | Req/s | Bytes | Errors (%) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Baseline | 1 | 31–31 | 36–37 | 42–45 | 6.397–6.505 | 83,057–83,057 | 0–0 |
+| Baseline | 10 | 675–810 | 937–1,167.4 | 1,041.2–1,917.95 | 2.104–2.314 | 83,057–83,057 | 0–0 |
+| Baseline | 50 | 3,905–4,232 | 5,028.95–6,334.95 | 5,509.29–7,109.78 | 2.375–2.49 | 83,057–83,057 | 0–0 |
+| After | 1 | 1–2 | 2–2 | 3–3 | 6.877–7.188 | 463–463 | 0–0 |
+| After | 10 | 5–5 | 46–50 | 46–50 | 2.676–2.698 | 463–463 | 0–0 |
+| After | 50 | 24–28.5 | 102–119 | 102–119 | 2.856–3.386 | 463–463 | 0–0 |
+
 ## ApacheBench results
 
 | Concurrency | Baseline median req/s (min–max) | Baseline errors | After median req/s (min–max) | After errors |
@@ -108,6 +122,15 @@ after measurements completed without heap exhaustion; their connection-refused e
 
 Focused pagination tests cover default metadata, deterministic ordering, a later page, an empty page, and HTTP 400
 for invalid query parameters. The full Gradle test suite and build passed with JDK 21.
+
+## Architectural errors
+
+| ID | Status |
+|---|---|
+| #19 — Missing baseline | Partial. The protocol and three valid runs at c1, c10, and c50 are recorded. c100 still lacks a valid series. |
+| #20 — Unbounded book results | Closed by database pagination and its HTTP regression test. |
+| #21 — No response compression | Not applicable to this baseline because it already negotiated gzip. |
+| #22 — No read cache | Open. This stage implemented pagination. |
 
 ## Limitations and evidence
 
@@ -156,3 +179,32 @@ has a complete, zero-error c100 JMeter series. The table above is diagnostic evi
 
 - [Baseline recheck evidence](bench/baseline/c100-recheck-20261203/)
 - [Paginated recheck evidence](bench/after/c100-recheck-20261203/)
+
+### IPv4 isolation at the required heap
+
+A diagnostic recheck used 127.0.0.1 for both load tools and kept 100 JMeter threads, zero ramp-up,
+the four samplers, the existing database, and -Xms512m -Xmx512m. The benchmark plan committed
+to the repository continues to default to localhost.
+
+| Baseline JMeter run | Global errors | GET /books errors | GET /loans/overdue errors |
+|---|---:|---:|---:|
+| Warm-up | 42/400 (10.50%) | 42/100 | 0/100 |
+| Measured 1 | 47/400 (11.75%) | 47/100 | 0/100 |
+| Measured 2 | 142/400 (35.50%) | 42/100 | 100/100 |
+| Measured 3 | 148/400 (37.00%) | 48/100 | 100/100 |
+
+The baseline ApacheBench warm-up completed at 6.10 req/s. Its measured run was stopped when switching
+to the paginated diagnostic. The paginated ApacheBench warm-up completed at 469.62 req/s. The earlier
+ApacheBench measured runs remain the reference. These warm-ups are excluded from the report's medians.
+
+| Paginated JMeter run | Global errors | GET /books errors | GET /loans/overdue errors |
+|---|---:|---:|---:|
+| Warm-up | 143/400 (35.75%) | 43/100 | 100/100 |
+| Measured 1 | 148/400 (37.00%) | 48/100 | 100/100 |
+| Measured 2 | 146/400 (36.50%) | 46/100 | 100/100 |
+| Measured 3 | 143/400 (35.75%) | 43/100 | 100/100 |
+
+All six measured IPv4 runs were rejected. Refused connections persisted with IPv4, and the
+overdue-loan sampler reached its response timeout under mixed load. The c50 result is still the
+primary comparison. See [baseline IPv4 evidence](bench/baseline/c100-ipv4-512m/) and
+[paginated IPv4 evidence](bench/after/c100-ipv4-512m/).

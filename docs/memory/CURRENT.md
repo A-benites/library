@@ -44,3 +44,12 @@
   100 overdue-loan response timeouts). It does not qualify for the PDF's zero-error requirement.
 - The Stage 4 appendix preserves the available user messages verbatim and labels the technical prompts reconstructed
   from Git and the specification. The c50 acceptance result remains valid.
+
+## IPv4 c100 diagnostic at 512 MB
+
+- Three measured baseline JMeter runs returned 11.75%, 35.50%, and 37.00% global errors. Three measured
+  paginated runs returned 37.00%, 36.50%, and 35.75%. All were rejected by the PDF criterion.
+- Both stages used the same existing database, 100 threads, no ramp-up, and the required 512 MB.
+  Direct IPv4 did not resolve the refused connections or the mixed-load response timeouts.
+- Original measured HTML dashboards are archived by stage. The runner now rejects JMeter results
+  with any errors and leaves rejected attempts under its temporary evidence directory.

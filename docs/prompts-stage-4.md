@@ -115,3 +115,24 @@ las instrucciones técnicas reconstruidas y los archivos que cambiaron.
 
 **Archivos** — docs/prompts-stage-4.md, docs/benchmark-stage-4.md, docs/memory/CURRENT.md y
 la evidencia del reintento en docs/bench/.
+
+## 4. Mantener el heap de la pauta y reintentar la aceptación
+
+**Modelo de esta revisión** — gpt-6.2-sol
+
+**Mensajes literales del usuario, en orden**
+
+> Agregale mas memoria entonces, si quieres hasta 4g pero quiero que este todo listo
+
+> espera, si pide 512, hagamoslo solo con eso pero dice que tiene que pasar todas las pruebas o que tenemos que hacer que pase?
+
+> intenta hacer lo que pide el pdf, en caso de que no se cumpla, intenta hacer que al menos intenten pasar
+
+**Trabajo realizado** — Se canceló el ensayo exploratorio con más memoria. El nuevo reintento conservó 512 MB, la
+base de datos de benchmark, las cuatro rutas y el inicio simultáneo de 100 usuarios. Se probó IPv4 local
+para aislar la resolución de localhost. Se corrigió el criterio de aceptación del runner, y se archivaron los
+dashboards HTML y los rangos de las corridas válidas.
+
+**Archivos** — docs/bench/run-benchmark.ps1, docs/bench/baseline/jmeter-dashboards.zip,
+docs/bench/after/jmeter-dashboards.zip, docs/benchmark-stage-4.md, docs/prompts-stage-4.md,
+docs/memory/CURRENT.md y la evidencia del reintento IPv4.
