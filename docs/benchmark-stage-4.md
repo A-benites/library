@@ -214,3 +214,12 @@ primary comparison. See [baseline IPv4 evidence](bench/baseline/c100-ipv4-512m/)
 The [instructor review report](informe-c100-stage-4.md) separates the baseline heap failure, initial TCP
 connection refusals, and SQLite contention. It links the experimental patches, raw samples, and thread captures.
 Those experiments use the required 512 MB heap and do not replace the original acceptance measurements.
+
+## c100 with shared experimental settings
+
+A separate c100 comparison used the required 512 MB and common HTTP and overdue-query settings.
+Both revisions completed three JMeter and three ApacheBench measured runs without errors. The
+adjusted catalog baseline had a median GET /books p95 of 31,078.05 ms, compared with 40,879 ms
+after pagination. Median response bytes went from 83,057 to 463. This supplementary experiment
+changes both revisions and does not replace the original Stage 3 baseline or the primary c50
+result. See the [instructor report and complete evidence](informe-c100-stage-4.md#repetición-con-configuración-común-a-512-mb).

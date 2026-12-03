@@ -152,3 +152,19 @@ de la serie oficial exigida por la pauta.
 
 **Archivos** — docs/informe-c100-stage-4.md, docs/benchmark-stage-4.md, docs/prompts-stage-4.md,
 docs/memory/CURRENT.md y la evidencia bajo docs/bench/.
+
+## 6. Repetir la serie con ajustes compartidos
+
+**Modelo de esta revisión** — gpt-6.2-sol
+
+**Mensaje literal del usuario**
+
+> intenta realizarlo
+
+**Trabajo realizado** — Se repitió c100 en dos copias aisladas con la misma configuración de
+Jetty, el mismo filtro de préstamos vencidos en SQL, los 100 usuarios de JMeter y el mismo heap
+de 512 MB. Se hicieron tres mediciones por herramienta y versión, se excluyeron los
+calentamientos y se separaron los resultados del baseline original.
+
+**Archivos** — docs/informe-c100-stage-4.md, docs/benchmark-stage-4.md, docs/memory/CURRENT.md,
+docs/prompts-stage-4.md y docs/bench/{baseline,after}/c100-common20/.

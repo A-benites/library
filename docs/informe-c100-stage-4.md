@@ -12,7 +12,7 @@ La pauta pide tres corridas medidas por nivel de concurrencia y descarta toda co
 |---|---|
 | Build y suite Gradle | Pasaron con Temurin 21. |
 | Métrica primaria c50 | El p95 mediano de `GET /books` bajó de 6.191,75 ms a 106 ms, una mejora de 98,29%. Las tres corridas de cada variante tuvieron 0% de errores. |
-| Benchmark c100 | La serie oficial de JMeter sigue incompleta. Se conservaron los intentos fallidos como diagnóstico. |
+| Benchmark c100 | El baseline original queda incompleto. Con una configuración común ajustada, las 12 corridas medidas tuvieron cero errores. |
 
 ## Fallos reproducidos con 100 usuarios
 
@@ -63,7 +63,7 @@ el fallo. El timeout más amplio no dio una solución estable al catálogo compl
 - [Log y salida de ApacheBench con el timeout ampliado](bench/baseline/c100-jetty-sql/longer-idle-timeout/)
 - [Parche experimental para la revisión anterior a paginación](bench/baseline/c100-jetty-sql/experiment.patch)
 
-## Para revisión docente
+## Evaluación de los primeros ensayos
 
 La evidencia sostiene la mejora de paginación en la métrica primaria de c50. Para c100, se obtuvo
 una corrida exploratoria limpia con la versión paginada y dos ajustes de diagnóstico. La versión
@@ -74,3 +74,57 @@ Si se permiten ajustes de infraestructura y del acceso a datos, el siguiente ens
 aplicar una configuración común a ambas variantes y repetir las tres mediciones en un entorno
 controlado. Para conservar el baseline exacto del Stage 3, la evidencia adjunta permite revisar
 c100 como límite observado de carga bajo las restricciones de la pauta.
+
+## Repetición con configuración común a 512 MB
+
+Para comprobar si los hallazgos permitían completar c100, se prepararon dos copias de trabajo.
+Una partió de la revisión 409c43f y devuelve el catálogo completo. La otra partió de la revisión
+635c7ba y devuelve la primera página de libros. Ambas usaron el mismo archivo SQLite, JDK 21,
+JMeter con 100 usuarios simultáneos, 60 segundos y los mismos cuatro samplers. Se aplicaron estos
+ajustes en ambas copias:
+
+- Cola de aceptación TCP de 256, un hilo de aceptación y dos selectores.
+- Grupo HTTP de 20 hilos y timeout de inactividad del conector de 120 segundos.
+- Filtro SQL para préstamos abiertos vencidos antes de cargar sus relaciones.
+
+El límite de hilos afecta el paralelismo interno del servidor. El generador sigue arrancando los
+100 usuarios en simultáneo y cuenta todos los fallos observados. Los resultados pertenecen al
+experimento con configuración común y se conservan separados de las ejecuciones del Stage 3 original.
+
+| Baseline ajustado, JMeter | Muestras totales | Errores globales | p95 de GET /books |
+|---|---:|---:|---:|
+| Medición 1 | 774 | 0 | 31.078,05 ms |
+| Medición 2 | 775 | 0 | 30.842,50 ms |
+| Medición 3 | 788 | 0 | 31.545,65 ms |
+
+La mediana del p95 de GET /books fue de 31.078,05 ms. Cada respuesta exitosa tuvo una mediana
+de 83.057 bytes registrados por JMeter.
+
+| Versión paginada ajustada, JMeter | Muestras totales | Errores globales | p95 de GET /books |
+|---|---:|---:|---:|
+| Medición 1 | 1.193 | 0 | 39.618,00 ms |
+| Medición 2 | 866 | 0 | 45.707,60 ms |
+| Medición 3 | 1.000 | 0 | 40.879,00 ms |
+
+| Mediana de tres corridas | Catálogo completo | Catálogo paginado |
+|---|---:|---:|
+| JMeter, p50 de GET /books | 6.189 ms | 293 ms |
+| JMeter, p95 de GET /books | 31.078,05 ms | 40.879 ms |
+| JMeter, p99 de GET /books | 34.439,48 ms | 45.557,44 ms |
+| JMeter, GET /books por segundo | 3,031 | 4,576 |
+| JMeter, bytes por GET /books exitoso | 83.057 | 463 |
+| ApacheBench, GET /books por segundo | 6,90 | 1.296,89 |
+
+ApacheBench completó tres corridas de 2.000 solicitudes por variante, todas sin fallos. Las tasas
+fueron 6,90, 6,79 y 6,92 solicitudes/s para el catálogo completo y 1.312,00, 1.296,89 y 1.282,72
+solicitudes/s para el catálogo paginado. Los calentamientos se excluyeron de las medianas.
+
+**Resultado del reintento.** Las 12 corridas medidas de c100 completaron sin errores con la
+configuración común y el heap exigido. En JMeter, la paginación redujo el p50 y los bytes, pero
+el p95 de c100 subió 31,5% durante la carga mixta. El p95 de c50 del protocolo original sigue
+siendo la métrica primaria y no se sustituye por estos resultados. Como el experimento incorpora
+cambios en el servidor y en la consulta de préstamos de ambas variantes, su validez como
+reemplazo del baseline original queda sujeta a la interpretación de la pauta por el profesor.
+
+- [Seis mediciones, dashboards y parche del catálogo completo](bench/baseline/c100-common20/)
+- [Seis mediciones, dashboards y parche de la versión paginada](bench/after/c100-common20/)

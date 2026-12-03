@@ -66,3 +66,11 @@
 - In the unpaginated experimental build, the run with fewer HTTP workers recorded no OOM but still gave
   53/533 HTTP connection closures. Extending the connector idle timeout reproduced heap exhaustion in
   ApacheBench warm-up. The original baseline c100 remains unqualified.
+
+## Shared experimental c100 configuration
+
+- Both variants completed 3 JMeter and 3 ApacheBench measurements at c100 with zero errors and
+  512 MB. Both had a TCP backlog of 256, a 20-thread HTTP pool, a 120-second listener idle timeout,
+  and an SQL filter for overdue loans. The original Stage 3 c100 result remains a separate record.
+- The adjusted c100 comparison had lower p50 and response bytes after pagination, but its p95
+  rose from 31,078.05 ms to 40,879 ms. See docs/informe-c100-stage-4.md for the evidence and caveats.
