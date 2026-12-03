@@ -1,0 +1,13 @@
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using C:\Users\amirb\AppData\Local\Temp\s4c100-20261203-110412\baseline\docs\bench\library.jmx
+Starting standalone test @ 2026 Dec 3 12:32:47 CLST (1796311967747)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +    348 in 00:02:14 =    2.6/s Avg: 20244 Min:     2 Max: 117119 Err:    47 (13.51%) Active: 53 Started: 100 Finished: 47
+summary +     52 in 00:00:04 =   14.7/s Avg: 104452 Min: 96188 Max: 108842 Err:     0 (0.00%) Active: 0 Started: 100 Finished: 100
+summary =    400 in 00:02:17 =    2.9/s Avg: 31191 Min:     2 Max: 117119 Err:    47 (11.75%)
+Tidying up ...    @ 2026 Dec 3 12:35:05 CLST (1796312105321)
+... end of run

@@ -1,0 +1,32 @@
+2026-12-03 12:28:26.119 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'books'
+2026-12-03 12:28:26.528 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `books` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `title` VARCHAR NOT NULL , `author` VARCHAR NOT NULL , `isbn` VARCHAR NOT NULL , `totalCopies` INTEGER NOT NULL , `availableCopies` INTEGER NOT NULL ) 
+2026-12-03 12:28:26.531 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'members'
+2026-12-03 12:28:26.532 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `members` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `name` VARCHAR NOT NULL , `email` VARCHAR NOT NULL ) 
+2026-12-03 12:28:26.538 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'loans'
+2026-12-03 12:28:26.539 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `loans` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `member_id` INTEGER NOT NULL , `book_id` INTEGER NOT NULL , `loanDate` VARCHAR NOT NULL , `dueDate` VARCHAR NOT NULL , `returnDate` VARCHAR , `returned` BOOLEAN , `overdueFee` DOUBLE PRECISION ) 
+2026-12-03 12:28:26.543 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'reservations'
+2026-12-03 12:28:26.544 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `reservations` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `member_id` INTEGER NOT NULL , `book_id` INTEGER NOT NULL , `reservedAt` VARCHAR NOT NULL , `fulfilled` BOOLEAN ) 
+2026-12-03 12:28:27.543 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - Database initialized
+2026-12-03 12:28:27.572 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - starting the member gRPC server on 127.0.0.1:50051
+2026-12-03 12:28:29.647 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Static file handler added: StaticFileConfig(hostedPath=/, directory=/public, location=CLASSPATH, precompressMaxSize=-1, aliasCheck=null, headers={Cache-Control=max-age=0}, skipFileFunction=null, mimeTypes={}, roles=[]). File system location: '[jar:file:///C:/Users/amirb/AppData/Local/Temp/stage4-tools/c100-ipv4/dist-stage4/lib/library-2.0.4.jar!/public/, jar:file:///C:/Users/amirb/AppData/Local/Temp/stage4-tools/c100-ipv4/dist-stage4/lib/library-2.0.4.jar!/public/]'
+2026-12-03 12:28:29.779 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - starting the web server on port 7070
+2026-12-03 12:28:29.912 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Starting Javalin ...
+2026-12-03 12:28:29.920 [34mINFO [0;39m [36morg.eclipse.jetty.server.Server[0;39m - jetty-12.1.12; built: 2026-08-03T22:37:55.389Z; git: 10dd3948f37767b84cc2c62358364f042e51dbbe; jvm 21.0.4+7-LTS
+2026-12-03 12:28:30.029 [34mINFO [0;39m [36mo.e.j.s.DefaultSessionIdManager[0;39m - Session workerName=node0
+2026-12-03 12:28:30.047 [34mINFO [0;39m [36mo.e.j.server.handler.ContextHandler[0;39m - Started oeje10s.ServletContextHandler@1d61c6dc{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@53c68ce{STARTED}}
+2026-12-03 12:28:30.066 [34mINFO [0;39m [36mo.e.j.e.s.ServletContextHandler[0;39m - Started oeje10s.ServletContextHandler@1d61c6dc{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@53c68ce{STARTED}}
+2026-12-03 12:28:30.111 [34mINFO [0;39m [36mo.e.jetty.server.AbstractConnector[0;39m - Started oejs.ServerConnector@75798d03{HTTP/1.1, (http/1.1)}{0.0.0.0:7070}
+2026-12-03 12:28:30.114 [34mINFO [0;39m [36morg.eclipse.jetty.server.Server[0;39m - Started oejs.Server@40f8f5a8{STARTING}[12.1.12,sto=0] @200ms
+2026-12-03 12:28:30.115 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - 
+       __                  ___          _____
+      / /___ __   ______ _/ (_)___     /__  /
+ __  / / __ `/ | / / __ `/ / / __ \      / /
+/ /_/ / /_/ /| |/ / /_/ / / / / / /     / /
+\____/\__,_/ |___/\__,_/_/_/_/ /_/     /_/
+
+       https://javalin.io/documentation
+
+2026-12-03 12:28:30.118 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Javalin started in 334ms \o/
+2026-12-03 12:28:30.127 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Listening on http://localhost:7070/
+2026-12-03 12:28:30.146 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - You are running Javalin 7.2.3 (released August 11, 2026).
+2026-12-03 12:28:30.148 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - Library application started on port 7070
