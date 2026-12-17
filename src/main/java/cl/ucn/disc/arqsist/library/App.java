@@ -51,7 +51,14 @@ public final class App {
      * @throws Exception if database initialization or server startup fails
      */
     public static void main(String[] args) throws Exception {
-        String jdbcUrl = System.getenv().getOrDefault("DB_URL", "jdbc:sqlite:database.db");
+        String dbPath = System.getenv().getOrDefault("DB_PATH", "database.db");
+        // Containers can bind gRPC to all interfaces; local runs use loopback.
+        String bindHost = System.getenv().getOrDefault("GRPC_BIND_HOST", "127.0.0.1");
+        // Keep the Stage 4 benchmark URL working when DB_PATH is not set.
+        String jdbcUrl = System.getenv().containsKey("DB_PATH")
+                ? "jdbc:sqlite:" + dbPath
+                : System.getenv().getOrDefault("DB_URL", "jdbc:sqlite:" + dbPath);
+        log.info("DB_PATH={}, GRPC_BIND_HOST={}", dbPath, bindHost);
         Database db = new Database(jdbcUrl);
         db.seedIfEmpty();
         log.info("Database initialized");
@@ -68,9 +75,9 @@ public final class App {
         ReservationService reservationService = new ReservationService(
                 reservationDao, memberDao, loanDao, bookService, clock);
 
-        log.info("starting the member gRPC server on {}:{}", MemberGrpcService.HOST, MemberGrpcService.PORT);
+        log.info("starting the member gRPC server on {}:{}", bindHost, MemberGrpcService.PORT);
         Server memberServer = NettyServerBuilder
-                .forAddress(new InetSocketAddress(MemberGrpcService.HOST, MemberGrpcService.PORT))
+                .forAddress(new InetSocketAddress(bindHost, MemberGrpcService.PORT))
                 .addService(new MemberGrpcService(memberService))
                 .build()
                 .start();
