@@ -32,7 +32,7 @@
 
 - Verified with `.\gradlew.bat test build installDist` and a forced rerun `.\gradlew.bat test --rerun-tasks` under JDK 21.
 - `docs/prompts-stage-4.md` records the detailed Stage 4 prompt, requested model name, changed files, and small commits.
-- Continue with Stage 5 from the refactor specification. Keep `.idea/`, `jmeter.log`, `database.db`, and
+- Keep `.idea/`, `jmeter.log`, `database.db`, and
   `database-bench.db*` out of version control.
 
 ## c100 recheck, 2026-12-03
@@ -89,3 +89,12 @@
 - The instructor report is available in the repository as `docs/informe-c100-stage-4.md` and `docs/informe-c100-stage-4.pdf`. The PDF was regenerated from the editable source and visually checked.
 - The strict c100 rubric item remains incomplete; the report preserves the failed attempts and supporting evidence. This closeout changed documentation only; application code, JDK, and 512 MB heap settings were left as measured.
 - The latest user message and changed-file list are recorded as prompt 12 in `docs/prompts-stage-4.md`.
+
+## Stage 5 delivery, 2026-12-17
+
+- Added C4 context, container, and component diagrams in `docs/c4-stage-5.md`. All three rendered with PlantUML 1.2025.10.
+- Added `Dockerfile`, `.dockerignore`, and `docker-compose.yaml`. The runtime uses a Temurin 21 JRE generated with `jlink` on Ubuntu 22.04. The full Temurin JRE base exceeded the image size target.
+- `App` reads `DB_PATH` and `GRPC_BIND_HOST`. `MemberClientApp` reads `GRPC_TARGET_HOST`. The earlier `DB_URL` benchmark setting remains supported when `DB_PATH` is absent.
+- The JDK 21 build passed. All 12 Compose acceptance cases passed. The image was 341 MB, and the container ran as UID 10001. The stop took 1.57 seconds.
+- The default Gradle server and client also ran in a temporary directory. The test containers and their volume were removed.
+- `docs/prompts-stage-5.md` preserves the user's exact message and lists the changed files. The model is recorded as GPT-6 because the variant ID was not exposed.

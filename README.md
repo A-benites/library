@@ -247,8 +247,58 @@ The client first lists all members, then looks up each supplied ID. A missing ID
 the client exits with status 1. The client applies a five-second deadline to every RPC. To check a missing ID, run
 `./gradlew runClient --args="9999"` while the server is running.
 
-The gRPC server binds only to loopback and uses plaintext transport without authentication or TLS. It is intended for
+By default, the gRPC server binds to loopback and uses plaintext transport without authentication or TLS. It is intended for
 local development and lab use.
+
+## Docker
+
+Build and start the services with the following command.
+
+```bash
+docker compose up -d --build
+```
+
+View the library logs with the following command.
+
+```bash
+docker compose logs -f library
+```
+
+Stop the services with the following command.
+
+```bash
+docker compose down
+```
+
+Open `http://localhost:7070` in your browser. Run the member client with optional member IDs.
+
+```bash
+docker compose run --rm member-client 1 2
+```
+
+The `library-data` volume stores the SQLite database. The volume survives `docker compose down`.
+
+To delete the volume and its data, run the following command.
+
+```bash
+docker compose down -v
+```
+
+The application accepts these environment variables.
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `DB_PATH` | `database.db` | SQLite file path |
+| `GRPC_BIND_HOST` | `127.0.0.1` | Server bind address |
+| `GRPC_TARGET_HOST` | `127.0.0.1` | Client server address |
+
+Compose sets the database path to `/data/database.db` and the server address to `0.0.0.0` inside the container.
+The gRPC host port binds to `127.0.0.1` only. The gRPC service has no TLS or authentication.
+
+Image size measured with `docker image ls library:stage5` is 341 MB.
+The runtime uses a Temurin 21 Java runtime built with `jlink` on Ubuntu 22.04.
+
+See the [C4 diagrams](docs/c4-stage-5.md) and [Stage 5 prompt log](docs/prompts-stage-5.md).
 
 ## Build & tests
 
