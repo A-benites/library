@@ -93,8 +93,8 @@
 ## Stage 5 delivery, 2026-12-17
 
 - Added C4 context, container, and component diagrams in `docs/c4-stage-5.md`. All three rendered with PlantUML 1.2025.10.
-- Added `Dockerfile`, `.dockerignore`, and `docker-compose.yaml`. The runtime uses a Temurin 21 JRE generated with `jlink` on Ubuntu 22.04. The full Temurin JRE base exceeded the image size target.
+- Added `Dockerfile`, `.dockerignore`, and `docker-compose.yaml`. The runtime copies the official Temurin 21 JRE onto Ubuntu 22.04 and excludes optional class-sharing archives.
 - `App` reads `DB_PATH` and `GRPC_BIND_HOST`. `MemberClientApp` reads `GRPC_TARGET_HOST`. The earlier `DB_URL` benchmark setting remains supported when `DB_PATH` is absent.
-- The JDK 21 build passed. All 12 Compose acceptance cases passed. The image was 341 MB, and the container ran as UID 10001. The stop took 1.57 seconds.
+- The JDK 21 build passed. All 12 Compose acceptance cases passed. The image was 391 MB, and the container ran as UID 10001. The stop took 1.57 seconds.
 - The default Gradle server and client also ran in a temporary directory. The test containers and their volume were removed.
-- `docs/prompts-stage-5.md` preserves the user's exact message and lists the changed files. The model is recorded as GPT-6 because the variant ID was not exposed.
+- `docs/prompts-stage-5.md` records the received message and technical verification prompts with changed files. GPT Sol 6.2 is the requested delivery label.

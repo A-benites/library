@@ -295,8 +295,8 @@ The application accepts these environment variables.
 Compose sets the database path to `/data/database.db` and the server address to `0.0.0.0` inside the container.
 The gRPC host port binds to `127.0.0.1` only. The gRPC service has no TLS or authentication.
 
-Image size measured with `docker image ls library:stage5` is 341 MB.
-The runtime uses a Temurin 21 Java runtime built with `jlink` on Ubuntu 22.04.
+Image size measured with `docker image ls library:stage5` is 391 MB.
+The runtime copies the official Temurin 21 JRE onto Ubuntu 22.04, excluding optional Java class-sharing archives.
 
 See the [C4 diagrams](docs/c4-stage-5.md) and [Stage 5 prompt log](docs/prompts-stage-5.md).
 

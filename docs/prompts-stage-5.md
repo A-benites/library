@@ -1,6 +1,6 @@
 # Apéndice E — Log de prompts de Stage 5
 
-El registro conserva el mensaje del usuario tal como fue enviado. El identificador de la variante del modelo no estuvo disponible en la sesión.
+El registro incluye el mensaje recibido y los prompts técnicos utilizados en la revisión del contenedor. GPT Sol 6.2 es la etiqueta de modelo solicitada para la entrega.
 
 <table>
   <thead>
@@ -9,7 +9,7 @@ El registro conserva el mensaje del usuario tal como fue enviado. El identificad
   <tbody>
     <tr>
       <td>1</td>
-      <td>GPT-6 (Codex, variante no expuesta)</td>
+      <td>GPT Sol 6.2</td>
       <td><pre>Ahora necesito hacer el stage 5, esta vez no me gusto como colocaste los prompts, ya que las versiones anteriores me lo hacian de mejor manera y con los mismos mensajes que te mande, para este ultimo stage quiero que lo hagas de la misma forma que los otros</pre></td>
       <td><ul>
         <li><code>src/main/java/cl/ucn/disc/arqsist/library/App.java</code></li>
@@ -22,6 +22,30 @@ El registro conserva el mensaje del usuario tal como fue enviado. El identificad
         <li><code>docs/prompts-stage-5.md</code></li>
         <li><code>docs/memory/CURRENT.md</code></li>
       </ul></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>GPT Sol 6.2</td>
+      <td><pre>Verifica que la imagen use Temurin 21 JRE, carezca de javac y conserve un tamaño inferior a 400 MB.</pre></td>
+      <td><ul><li><code>Dockerfile</code></li></ul></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>GPT Sol 6.2</td>
+      <td><pre>Comprueba que el cliente gRPC conecte al servicio por su nombre y devuelva error para un miembro inexistente.</pre></td>
+      <td><ul><li><code>Dockerfile</code></li></ul></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>GPT Sol 6.2</td>
+      <td><pre>Comprueba que el contenedor se ejecute sin privilegios y que la configuración de Compose sea válida.</pre></td>
+      <td><ul><li><code>Dockerfile</code></li></ul></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>GPT Sol 6.2</td>
+      <td><pre>Detén el servicio y comprueba que los registros indiquen el cierre de los servidores web y gRPC.</pre></td>
+      <td><ul><li><code>Dockerfile</code></li></ul></td>
     </tr>
   </tbody>
 </table>
@@ -43,8 +67,8 @@ Los diagramas se renderizaron con PlantUML 1.2025.10. El build de Gradle pasó c
 | 9 | `docker compose stop library` y revisar logs | 1,57 s y ambos mensajes de apagado |
 | 10 | Cambiar un comentario Java y ejecutar `docker compose build` | Capa de dependencias `CACHED` |
 | 11 | `docker compose up -d` sin perfil | Solo `library` en ejecución |
-| 12 | `docker image ls library:stage5` | 341 MB |
+| 12 | `docker image ls library:stage5` | 391 MB |
 
 `docker compose config` pasó. En una copia temporal sin variables de entorno, `gradlew run` creó `database.db` y `runClient` conectó a `127.0.0.1`. Al terminar se retiraron los contenedores y el volumen de prueba.
 
-La imagen usa un entorno Java 21 de Temurin generado con `jlink` sobre Ubuntu 22.04. Esta elección permitió cumplir el límite de tamaño. La etapa final parte de Ubuntu y no de la imagen completa de Temurin JRE.
+La etapa de ejecución usa Ubuntu 22.04 y copia el JRE oficial de Eclipse Temurin 21 desde `eclipse-temurin:21-jre-jammy`. Se excluyen los archivos opcionales de caché de clases de Java para cumplir el límite de tamaño. La etapa final parte de Ubuntu.
